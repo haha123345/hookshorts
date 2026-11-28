@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 83,
+ "episode": 84,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -85,7 +85,8 @@
   "https://www.upworthy.com/pn-artist-shirt-confuses-ai-surveillance-cameras/",
   "https://www.boredpanda.com/marathon-runner-diarrhea-12-times-refuses-to-quit-backlash/",
   "https://www.upworthy.com/pn-mom-behind-girl-scouts-allergy-friendly-cookie/",
-  "https://www.goodnewsnetwork.org/loud-neighbor-parkinsons-gofundme/"
+  "https://www.goodnewsnetwork.org/loud-neighbor-parkinsons-gofundme/",
+  "https://www.boredpanda.com/bride-mother-in-law-wedding-dress-bridal-shop-drama/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -907,6 +908,16 @@
    "channels": [],
    "story": "https://www.goodnewsnetwork.org/loud-neighbor-parkinsons-gofundme/",
    "title": "층간소음인 줄 알았더니 윗집 할머니의 안타까운 사연"
+  },
+  "ep084": {
+   "date": "2026-11-28 18:54",
+   "seconds": 74,
+   "theme": "사연",
+   "hook": "며느리 드레스를 훔쳐본 / 시어머니가 꺼낸 거짓말",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.boredpanda.com/bride-mother-in-law-wedding-dress-bridal-shop-drama/",
+   "title": "며느리 드레스 몰래 조사하다 걸린 시어머니"
   }
  },
  "archive": [
@@ -1637,6 +1648,15 @@
    "theme": "사연",
    "title": "층간소음인 줄 알았더니 윗집 할머니의 안타까운 사연",
    "seconds": 88,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-11",
+   "asset": "20261129_0354_ep084.mp4",
+   "ep": "ep084",
+   "theme": "사연",
+   "title": "며느리 드레스 몰래 조사하다 걸린 시어머니",
+   "seconds": 74,
    "used": false
   }
  ],
