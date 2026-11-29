@@ -1578,7 +1578,7 @@
    "theme": "사연",
    "title": "아내 여권으로 해외여행 성공한 남자의 결말",
    "seconds": 76,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-11",
@@ -1587,7 +1587,7 @@
    "theme": "사연",
    "title": "고양이 엉덩이가 베개에 진짜 닿을까?",
    "seconds": 77,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-11",
@@ -1596,7 +1596,7 @@
    "theme": "사연",
    "title": "45년 전 사라진 13세기 성모상이 마침내 되돌아온 이유",
    "seconds": 82,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-11",
@@ -1605,7 +1605,7 @@
    "theme": "사연",
    "title": "전처 이름 가리려고 프랑스어 타투 새겼다가 생긴 일",
    "seconds": 89,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-11",
@@ -1614,7 +1614,7 @@
    "theme": "사연",
    "title": "직장 상사의 협박 문자를 부사장에게 보여주자 벌어진 일",
    "seconds": 93,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-11",
@@ -1623,7 +1623,7 @@
    "theme": "사연",
    "title": "생방송 댄스 경연 중 의족이 빠진 남성의 결말",
    "seconds": 77,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-11",
@@ -1632,7 +1632,7 @@
    "theme": "사연",
    "title": "AI 카메라도 감쪽같이 속이는 마법의 티셔츠",
    "seconds": 72,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-11",
@@ -1641,7 +1641,7 @@
    "theme": "사연",
    "title": "똥 10번 싸며 마라톤 완주한 남자의 반전",
    "seconds": 77,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-11",
@@ -1650,7 +1650,7 @@
    "theme": "사연",
    "title": "알레르기 딸을 위해 400억 대박 낸 미국 엄마 실화",
    "seconds": 76,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-11",
@@ -1659,7 +1659,7 @@
    "theme": "사연",
    "title": "층간소음인 줄 알았더니 윗집 할머니의 안타까운 사연",
    "seconds": 88,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-11",
@@ -1668,7 +1668,7 @@
    "theme": "사연",
    "title": "며느리 드레스 몰래 조사하다 걸린 시어머니",
    "seconds": 74,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-11",
@@ -1677,7 +1677,7 @@
    "theme": "사연",
    "title": "남편의 불륜 증거를 들고 찾아온 직장 동료",
    "seconds": 83,
-   "used": false
+   "used": true
   }
  ],
  "channel_dump": {
@@ -2600,6 +2600,15 @@
    "tag": "shorts-2026-11",
    "asset": "long_20261123_0835.mp4",
    "thumb_asset": "long_20261123_0835_thumb.jpg"
+  },
+  {
+   "date": "2026-11-30 00:25",
+   "title": "아내 여권으로 출국 성공한 남자의 결말? 듣고도 믿기 힘든 해외 실화 몰아보기",
+   "youtube": null,
+   "minutes": 16.2,
+   "tag": "shorts-2026-11",
+   "asset": "long_20261130_0024.mp4",
+   "thumb_asset": "long_20261130_0024_thumb.jpg"
   }
  ],
  "tg_offset": 359912132,
