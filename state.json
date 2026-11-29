@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 84,
+ "episode": 85,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -86,7 +86,8 @@
   "https://www.boredpanda.com/marathon-runner-diarrhea-12-times-refuses-to-quit-backlash/",
   "https://www.upworthy.com/pn-mom-behind-girl-scouts-allergy-friendly-cookie/",
   "https://www.goodnewsnetwork.org/loud-neighbor-parkinsons-gofundme/",
-  "https://www.boredpanda.com/bride-mother-in-law-wedding-dress-bridal-shop-drama/"
+  "https://www.boredpanda.com/bride-mother-in-law-wedding-dress-bridal-shop-drama/",
+  "https://www.boredpanda.com/husband-coworker-obsessed-sabotage-marriage/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -918,6 +919,16 @@
    "channels": [],
    "story": "https://www.boredpanda.com/bride-mother-in-law-wedding-dress-bridal-shop-drama/",
    "title": "며느리 드레스 몰래 조사하다 걸린 시어머니"
+  },
+  "ep085": {
+   "date": "2026-11-29 10:29",
+   "seconds": 83,
+   "theme": "사연",
+   "hook": "남편 동료가 집으로 찾아와 / 불륜 증거 20장 들이민 이유",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.boredpanda.com/husband-coworker-obsessed-sabotage-marriage/",
+   "title": "남편의 불륜 증거를 들고 찾아온 직장 동료"
   }
  },
  "archive": [
@@ -1657,6 +1668,15 @@
    "theme": "사연",
    "title": "며느리 드레스 몰래 조사하다 걸린 시어머니",
    "seconds": 74,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-11",
+   "asset": "20261129_1929_ep085.mp4",
+   "ep": "ep085",
+   "theme": "사연",
+   "title": "남편의 불륜 증거를 들고 찾아온 직장 동료",
+   "seconds": 83,
    "used": false
   }
  ],
