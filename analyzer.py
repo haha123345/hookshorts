@@ -325,6 +325,9 @@ REPORT_PROMPT = """너는 한국 유튜브 쇼츠 성장 컨설턴트야. 아래
 {keywords}
 
 데이터에 있는 것만 근거로 말하고, 데이터가 적으면 '데이터 부족'이라고 솔직히 말해. 지어내지 마.
+단, 'avoid_topics'·'story_topics'·'recommended_keywords'·'drop_keywords'·'hook_examples' 같은 목록 칸에는
+'데이터 부족' 같은 설명 문구를 넣지 마 (이 칸들은 그대로 검색어·소재 규칙으로 자동 적용돼). 근거가 없으면 빈 목록 [] 으로 둬.
+'데이터 부족'이라는 말은 one_line·my_channel 에만 써.
 반드시 아래 JSON만 출력해:
 {{
  "one_line": "이번 주 핵심 한 줄",

@@ -33,7 +33,7 @@ CLIP_DIR = INPUT_DIR / "clips"
 OUTPUT_DIR = BASE / "output"
 STATE_PATH = BASE / "state.json"
 CONFIG_PATH = BASE / "config.json"
-VERSION = "v25.3 (대본 410~460자로 줄여 70초대 복귀·첫 문장 지명 시작 금지·유튜브 토큰 갱신 실패 원인 로그)"
+VERSION = "v25.4 (예약 실행이 늦어도 12·18·21시 공개 칸을 빈 칸부터 채움·막힌 Guardian 피드 제거·주간 분석 목록에 '데이터 부족' 문구 금지)"
 
 
 # ================================================================ 설정/상태

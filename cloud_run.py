@@ -49,13 +49,34 @@ def slot_type(cfg):
     return (best or {}).get("type", "story"), (best or {}).get("time", "")
 
 
-def publish_time(cfg, at):
-    """그 칸의 공개 시각 (오늘, KST) → datetime. 없으면 None"""
-    for s in cfg.get("cloud_schedule") or []:
-        if s.get("time") == at and s.get("publish"):
-            h, m = (int(x) for x in s["publish"].split(":"))
-            t = now_kst().replace(hour=h, minute=m, second=0, microsecond=0)
-            return t if t > now_kst() - timedelta(hours=3) else t + timedelta(days=1)
+def publish_time(cfg, at, state=None):
+    """공개 시각 (KST) → datetime. 없으면 None
+    GitHub 예약 실행이 몇 시간씩 늦게 시작돼도 12·18·21시 칸이 고르게 채워지도록,
+    '지금부터 40분 뒤 이후의 공개 칸 중 아직 아무 영상도 예약하지 않은 가장 이른 칸'을 고른다."""
+    pubs = sorted({s["publish"] for s in cfg.get("cloud_schedule") or [] if s.get("publish")})
+    if not pubs:
+        return None
+    now = now_kst()
+    taken = set()
+    if state is not None:
+        keep = []
+        for x in state.get("publish_slots") or []:
+            try:
+                t = datetime.fromisoformat(x)
+            except (TypeError, ValueError):
+                continue
+            if t > now - timedelta(days=1):
+                keep.append(x)
+                taken.add(t)
+        state["publish_slots"] = keep
+    for day in range(0, 4):
+        for p in pubs:
+            h, m = (int(x) for x in p.split(":"))
+            t = (now + timedelta(days=day)).replace(hour=h, minute=m, second=0, microsecond=0)
+            if t >= now + timedelta(minutes=40) and t not in taken:
+                if state is not None:
+                    state["publish_slots"].append(t.isoformat())
+                return t
     return None
 
 
@@ -150,7 +171,7 @@ def main():
 
     if at != "수동" and cfg.get("auto_publish", True):
         import uploader
-        uploader.PUBLISH_AT["at"] = publish_time(cfg, at)
+        uploader.PUBLISH_AT["at"] = publish_time(cfg, at, state)
         print(f"  자동 공개 예약: {uploader.PUBLISH_AT['at']}")
     handle_messages(env, cfg, state, tg)
     finder.save_state(state)
