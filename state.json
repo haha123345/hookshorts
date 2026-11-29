@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 85,
+ "episode": 86,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -87,7 +87,8 @@
   "https://www.upworthy.com/pn-mom-behind-girl-scouts-allergy-friendly-cookie/",
   "https://www.goodnewsnetwork.org/loud-neighbor-parkinsons-gofundme/",
   "https://www.boredpanda.com/bride-mother-in-law-wedding-dress-bridal-shop-drama/",
-  "https://www.boredpanda.com/husband-coworker-obsessed-sabotage-marriage/"
+  "https://www.boredpanda.com/husband-coworker-obsessed-sabotage-marriage/",
+  "https://www.upworthy.com/woman-refuses-to-train-her-younger-replacement-ex1/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -929,6 +930,16 @@
    "channels": [],
    "story": "https://www.boredpanda.com/husband-coworker-obsessed-sabotage-marriage/",
    "title": "남편의 불륜 증거를 들고 찾아온 직장 동료"
+  },
+  "ep086": {
+   "date": "2026-11-29 16:50",
+   "seconds": 81,
+   "theme": "사연",
+   "hook": "25년 다닌 회사에서 / 자리 넘기라는 황당한 요구",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/woman-refuses-to-train-her-younger-replacement-ex1/",
+   "title": "25년 다닌 회사에서 자리를 넘기라 하자 여성이 한 행동"
   }
  },
  "archive": [
@@ -1678,6 +1689,15 @@
    "title": "남편의 불륜 증거를 들고 찾아온 직장 동료",
    "seconds": 83,
    "used": true
+  },
+  {
+   "tag": "shorts-2026-11",
+   "asset": "20261130_0150_ep086.mp4",
+   "ep": "ep086",
+   "theme": "사연",
+   "title": "25년 다닌 회사에서 자리를 넘기라 하자 여성이 한 행동",
+   "seconds": 81,
+   "used": false
   }
  ],
  "channel_dump": {
