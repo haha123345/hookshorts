@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 86,
+ "episode": 87,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -88,7 +88,8 @@
   "https://www.goodnewsnetwork.org/loud-neighbor-parkinsons-gofundme/",
   "https://www.boredpanda.com/bride-mother-in-law-wedding-dress-bridal-shop-drama/",
   "https://www.boredpanda.com/husband-coworker-obsessed-sabotage-marriage/",
-  "https://www.upworthy.com/woman-refuses-to-train-her-younger-replacement-ex1/"
+  "https://www.upworthy.com/woman-refuses-to-train-her-younger-replacement-ex1/",
+  "https://www.upworthy.com/dog-trainer-noticed-a-man-walking-every-day-with-a-dog-leash-but-no-dog-she-asked-why-and-his-reply-brought-them-both-to-tears-ex1/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -940,6 +941,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/woman-refuses-to-train-her-younger-replacement-ex1/",
    "title": "25년 다닌 회사에서 자리를 넘기라 하자 여성이 한 행동"
+  },
+  "ep087": {
+   "date": "2026-11-29 19:22",
+   "seconds": 71,
+   "theme": "사연",
+   "hook": "강아지 없이 목줄만 잡고 / 매일 산책하는 남자의 사연",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/dog-trainer-noticed-a-man-walking-every-day-with-a-dog-leash-but-no-dog-she-asked-why-and-his-reply-brought-them-both-to-tears-ex1/",
+   "title": "목줄만 잡고 매일 산책하는 남자의 가슴 아픈 사연"
   }
  },
  "archive": [
@@ -1697,6 +1708,15 @@
    "theme": "사연",
    "title": "25년 다닌 회사에서 자리를 넘기라 하자 여성이 한 행동",
    "seconds": 81,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-11",
+   "asset": "20261130_0422_ep087.mp4",
+   "ep": "ep087",
+   "theme": "사연",
+   "title": "목줄만 잡고 매일 산책하는 남자의 가슴 아픈 사연",
+   "seconds": 71,
    "used": false
   }
  ],
