@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 88,
+ "episode": 89,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -90,7 +90,8 @@
   "https://www.boredpanda.com/husband-coworker-obsessed-sabotage-marriage/",
   "https://www.upworthy.com/woman-refuses-to-train-her-younger-replacement-ex1/",
   "https://www.upworthy.com/dog-trainer-noticed-a-man-walking-every-day-with-a-dog-leash-but-no-dog-she-asked-why-and-his-reply-brought-them-both-to-tears-ex1/",
-  "https://www.upworthy.com/australian-shephard-dog-uses-talk-buttons-to-warn-family-ex1/"
+  "https://www.upworthy.com/australian-shephard-dog-uses-talk-buttons-to-warn-family-ex1/",
+  "https://www.boredpanda.com/husband-getting-allowance-mom/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -962,6 +963,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/australian-shephard-dog-uses-talk-buttons-to-warn-family-ex1/",
    "title": "집안 대참사 막아낸 강아지의 찌릿한 경고"
+  },
+  "ep089": {
+   "date": "2026-11-30 20:58",
+   "seconds": 76,
+   "theme": "사연",
+   "hook": "생활비를 더 내던 아내가 / 남편의 비밀을 알게 됐습니다",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.boredpanda.com/husband-getting-allowance-mom/",
+   "title": "생활비를 더 냈더니 어머니 용돈 숨긴 남편"
   }
  },
  "archive": [
@@ -1737,6 +1748,15 @@
    "theme": "사연",
    "title": "집안 대참사 막아낸 강아지의 찌릿한 경고",
    "seconds": 79,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261201_0558_ep089.mp4",
+   "ep": "ep089",
+   "theme": "사연",
+   "title": "생활비를 더 냈더니 어머니 용돈 숨긴 남편",
+   "seconds": 76,
    "used": false
   }
  ],
@@ -2819,6 +2839,7 @@
   ]
  },
  "publish_slots": [
-  "2026-12-01T12:00:00+09:00"
+  "2026-12-01T12:00:00+09:00",
+  "2026-12-01T18:00:00+09:00"
  ]
 }
