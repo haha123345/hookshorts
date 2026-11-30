@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 87,
+ "episode": 88,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -89,7 +89,8 @@
   "https://www.boredpanda.com/bride-mother-in-law-wedding-dress-bridal-shop-drama/",
   "https://www.boredpanda.com/husband-coworker-obsessed-sabotage-marriage/",
   "https://www.upworthy.com/woman-refuses-to-train-her-younger-replacement-ex1/",
-  "https://www.upworthy.com/dog-trainer-noticed-a-man-walking-every-day-with-a-dog-leash-but-no-dog-she-asked-why-and-his-reply-brought-them-both-to-tears-ex1/"
+  "https://www.upworthy.com/dog-trainer-noticed-a-man-walking-every-day-with-a-dog-leash-but-no-dog-she-asked-why-and-his-reply-brought-them-both-to-tears-ex1/",
+  "https://www.upworthy.com/australian-shephard-dog-uses-talk-buttons-to-warn-family-ex1/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -951,6 +952,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/dog-trainer-noticed-a-man-walking-every-day-with-a-dog-leash-but-no-dog-she-asked-why-and-his-reply-brought-them-both-to-tears-ex1/",
    "title": "목줄만 잡고 매일 산책하는 남자의 가슴 아픈 사연"
+  },
+  "ep088": {
+   "date": "2026-11-30 11:37",
+   "seconds": 79,
+   "theme": "사연",
+   "hook": "밥 먹던 강아지가 갑자기 / 의문의 버튼을 눌러댄 이유",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/australian-shephard-dog-uses-talk-buttons-to-warn-family-ex1/",
+   "title": "집안 대참사 막아낸 강아지의 찌릿한 경고"
   }
  },
  "archive": [
@@ -1717,6 +1728,15 @@
    "theme": "사연",
    "title": "목줄만 잡고 매일 산책하는 남자의 가슴 아픈 사연",
    "seconds": 71,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-11",
+   "asset": "20261130_2037_ep088.mp4",
+   "ep": "ep088",
+   "theme": "사연",
+   "title": "집안 대참사 막아낸 강아지의 찌릿한 경고",
+   "seconds": 79,
    "used": false
   }
  ],
@@ -2797,5 +2817,8 @@
   "avoid": [
    "데이터 부족"
   ]
- }
+ },
+ "publish_slots": [
+  "2026-12-01T12:00:00+09:00"
+ ]
 }
