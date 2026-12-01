@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 90,
+ "episode": 91,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -92,7 +92,8 @@
   "https://www.upworthy.com/dog-trainer-noticed-a-man-walking-every-day-with-a-dog-leash-but-no-dog-she-asked-why-and-his-reply-brought-them-both-to-tears-ex1/",
   "https://www.upworthy.com/australian-shephard-dog-uses-talk-buttons-to-warn-family-ex1/",
   "https://www.boredpanda.com/husband-getting-allowance-mom/",
-  "https://www.goodnewsnetwork.org/worthless-chinese-coins-kept-in-shoebox-sell-for-36k/"
+  "https://www.goodnewsnetwork.org/worthless-chinese-coins-kept-in-shoebox-sell-for-36k/",
+  "https://www.goodnewsnetwork.org/small-town-gets-a-superhero-banana-man-peels-around-on-bike-leaving-smiles-in-his-wake/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -2861,6 +2862,7 @@
  "publish_slots": [
   "2026-12-01T12:00:00+09:00",
   "2026-12-01T18:00:00+09:00",
-  "2026-12-01T21:00:00+09:00"
+  "2026-12-01T21:00:00+09:00",
+  "2026-12-02T12:00:00+09:00"
  ]
 }
