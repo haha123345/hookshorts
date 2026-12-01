@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 89,
+ "episode": 90,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -91,7 +91,8 @@
   "https://www.upworthy.com/woman-refuses-to-train-her-younger-replacement-ex1/",
   "https://www.upworthy.com/dog-trainer-noticed-a-man-walking-every-day-with-a-dog-leash-but-no-dog-she-asked-why-and-his-reply-brought-them-both-to-tears-ex1/",
   "https://www.upworthy.com/australian-shephard-dog-uses-talk-buttons-to-warn-family-ex1/",
-  "https://www.boredpanda.com/husband-getting-allowance-mom/"
+  "https://www.boredpanda.com/husband-getting-allowance-mom/",
+  "https://www.goodnewsnetwork.org/worthless-chinese-coins-kept-in-shoebox-sell-for-36k/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -973,6 +974,16 @@
    "channels": [],
    "story": "https://www.boredpanda.com/husband-getting-allowance-mom/",
    "title": "생활비를 더 냈더니 어머니 용돈 숨긴 남편"
+  },
+  "ep090": {
+   "date": "2026-12-01 00:06",
+   "seconds": 74,
+   "theme": "사연",
+   "hook": "신발 상자에 버려진 동전이 / 대폭등을 기록한 진짜 이유",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.goodnewsnetwork.org/worthless-chinese-coins-kept-in-shoebox-sell-for-36k/",
+   "title": "신발 상자 속 버려진 동전의 충격적인 몸값"
   }
  },
  "archive": [
@@ -1757,6 +1768,15 @@
    "theme": "사연",
    "title": "생활비를 더 냈더니 어머니 용돈 숨긴 남편",
    "seconds": 76,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261201_0906_ep090.mp4",
+   "ep": "ep090",
+   "theme": "사연",
+   "title": "신발 상자 속 버려진 동전의 충격적인 몸값",
+   "seconds": 74,
    "used": false
   }
  ],
@@ -2840,6 +2860,7 @@
  },
  "publish_slots": [
   "2026-12-01T12:00:00+09:00",
-  "2026-12-01T18:00:00+09:00"
+  "2026-12-01T18:00:00+09:00",
+  "2026-12-01T21:00:00+09:00"
  ]
 }
