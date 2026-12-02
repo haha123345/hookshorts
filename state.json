@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 91,
+ "episode": 92,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -93,7 +93,8 @@
   "https://www.upworthy.com/australian-shephard-dog-uses-talk-buttons-to-warn-family-ex1/",
   "https://www.boredpanda.com/husband-getting-allowance-mom/",
   "https://www.goodnewsnetwork.org/worthless-chinese-coins-kept-in-shoebox-sell-for-36k/",
-  "https://www.goodnewsnetwork.org/small-town-gets-a-superhero-banana-man-peels-around-on-bike-leaving-smiles-in-his-wake/"
+  "https://www.goodnewsnetwork.org/small-town-gets-a-superhero-banana-man-peels-around-on-bike-leaving-smiles-in-his-wake/",
+  "https://www.upworthy.com/woman-explains-how-dry-cleaning-actually-works-ex1/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -985,6 +986,16 @@
    "channels": [],
    "story": "https://www.goodnewsnetwork.org/worthless-chinese-coins-kept-in-shoebox-sell-for-36k/",
    "title": "신발 상자 속 버려진 동전의 충격적인 몸값"
+  },
+  "ep092": {
+   "date": "2026-12-02 05:28",
+   "seconds": 69,
+   "theme": "사연",
+   "hook": "세탁소에 맡긴 옷의 비밀을 알게 된 / 사람들의 황당한 반응",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/woman-explains-how-dry-cleaning-actually-works-ex1/",
+   "title": "세탁소 카운터 뒤에서 벌어지는 놀라운 진실"
   }
  },
  "archive": [
@@ -1778,6 +1789,15 @@
    "theme": "사연",
    "title": "신발 상자 속 버려진 동전의 충격적인 몸값",
    "seconds": 74,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261202_1428_ep092.mp4",
+   "ep": "ep092",
+   "theme": "사연",
+   "title": "세탁소 카운터 뒤에서 벌어지는 놀라운 진실",
+   "seconds": 69,
    "used": false
   }
  ],
@@ -2860,9 +2880,9 @@
   ]
  },
  "publish_slots": [
-  "2026-12-01T12:00:00+09:00",
   "2026-12-01T18:00:00+09:00",
   "2026-12-01T21:00:00+09:00",
-  "2026-12-02T12:00:00+09:00"
+  "2026-12-02T12:00:00+09:00",
+  "2026-12-02T18:00:00+09:00"
  ]
 }
