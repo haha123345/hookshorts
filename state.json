@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 92,
+ "episode": 93,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -94,7 +94,8 @@
   "https://www.boredpanda.com/husband-getting-allowance-mom/",
   "https://www.goodnewsnetwork.org/worthless-chinese-coins-kept-in-shoebox-sell-for-36k/",
   "https://www.goodnewsnetwork.org/small-town-gets-a-superhero-banana-man-peels-around-on-bike-leaving-smiles-in-his-wake/",
-  "https://www.upworthy.com/woman-explains-how-dry-cleaning-actually-works-ex1/"
+  "https://www.upworthy.com/woman-explains-how-dry-cleaning-actually-works-ex1/",
+  "https://www.upworthy.com/pn-seller-gives-late-grandpas-tow-truck-back-free/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -996,6 +997,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/woman-explains-how-dry-cleaning-actually-works-ex1/",
    "title": "세탁소 카운터 뒤에서 벌어지는 놀라운 진실"
+  },
+  "ep093": {
+   "date": "2026-12-02 08:53",
+   "seconds": 74,
+   "theme": "사연",
+   "hook": "팔렸다던 할아버지의 차가 / 집 마당에 나타난 이유",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/pn-seller-gives-late-grandpas-tow-truck-back-free/",
+   "title": "돌아가신 할아버지의 차를 5시간 운전해 선물한 남자의 사연"
   }
  },
  "archive": [
@@ -1798,6 +1809,15 @@
    "theme": "사연",
    "title": "세탁소 카운터 뒤에서 벌어지는 놀라운 진실",
    "seconds": 69,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261202_1753_ep093.mp4",
+   "ep": "ep093",
+   "theme": "사연",
+   "title": "돌아가신 할아버지의 차를 5시간 운전해 선물한 남자의 사연",
+   "seconds": 74,
    "used": false
   }
  ],
@@ -2883,6 +2903,7 @@
   "2026-12-01T18:00:00+09:00",
   "2026-12-01T21:00:00+09:00",
   "2026-12-02T12:00:00+09:00",
-  "2026-12-02T18:00:00+09:00"
+  "2026-12-02T18:00:00+09:00",
+  "2026-12-02T21:00:00+09:00"
  ]
 }
