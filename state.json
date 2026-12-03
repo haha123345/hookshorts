@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 93,
+ "episode": 94,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -95,7 +95,8 @@
   "https://www.goodnewsnetwork.org/worthless-chinese-coins-kept-in-shoebox-sell-for-36k/",
   "https://www.goodnewsnetwork.org/small-town-gets-a-superhero-banana-man-peels-around-on-bike-leaving-smiles-in-his-wake/",
   "https://www.upworthy.com/woman-explains-how-dry-cleaning-actually-works-ex1/",
-  "https://www.upworthy.com/pn-seller-gives-late-grandpas-tow-truck-back-free/"
+  "https://www.upworthy.com/pn-seller-gives-late-grandpas-tow-truck-back-free/",
+  "https://www.goodnewsnetwork.org/dave-jacobson-letters-from-gloucester-project/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1007,6 +1008,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/pn-seller-gives-late-grandpas-tow-truck-back-free/",
    "title": "돌아가신 할아버지의 차를 5시간 운전해 선물한 남자의 사연"
+  },
+  "ep094": {
+   "date": "2026-12-03 00:26",
+   "seconds": 80,
+   "theme": "사연",
+   "hook": "부상병의 목숨을 건진 / 초등학생들의 비밀",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.goodnewsnetwork.org/dave-jacobson-letters-from-gloucester-project/",
+   "title": "60년 전 초등학생의 편지가 부상병을 살린 이유"
   }
  },
  "archive": [
@@ -1818,6 +1829,15 @@
    "theme": "사연",
    "title": "돌아가신 할아버지의 차를 5시간 운전해 선물한 남자의 사연",
    "seconds": 74,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261203_0926_ep094.mp4",
+   "ep": "ep094",
+   "theme": "사연",
+   "title": "60년 전 초등학생의 편지가 부상병을 살린 이유",
+   "seconds": 80,
    "used": false
   }
  ],
@@ -2900,10 +2920,9 @@
   ]
  },
  "publish_slots": [
-  "2026-12-01T18:00:00+09:00",
-  "2026-12-01T21:00:00+09:00",
   "2026-12-02T12:00:00+09:00",
   "2026-12-02T18:00:00+09:00",
-  "2026-12-02T21:00:00+09:00"
+  "2026-12-02T21:00:00+09:00",
+  "2026-12-03T12:00:00+09:00"
  ]
 }
