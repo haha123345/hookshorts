@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 98,
+ "episode": 99,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -100,7 +100,8 @@
   "https://www.upworthy.com/paul-mccartney-woke-up-with-a-melody-in-his-head-he-spent-weeks-asking-if-it-belonged-to-someone/",
   "https://www.upworthy.com/one-american-apple-pie-recipe-has-no-apples-the-secret-is-sitting-in-the-cracker-aisle/",
   "https://www.upworthy.com/in-1985-after-a-pianist-canceled-johnny-carson-asked-an-audience-member-to-play-he-was-magical-ex1/",
-  "https://www.boredpanda.com/influencer-jake-hillhouse-social-media-stunt-la-river-helicopter-rescue-karma/"
+  "https://www.boredpanda.com/influencer-jake-hillhouse-social-media-stunt-la-river-helicopter-rescue-karma/",
+  "https://www.boredpanda.com/woman-abandoned-by-man-on-first-date-cruise/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1062,6 +1063,16 @@
    "channels": [],
    "story": "https://www.boredpanda.com/influencer-jake-hillhouse-social-media-stunt-la-river-helicopter-rescue-karma/",
    "title": "폭우 속 강에서 보트 타다 집 앞에서 체포된 인플루언서"
+  },
+  "ep099": {
+   "date": "2026-12-04 19:53",
+   "seconds": 78,
+   "theme": "사연",
+   "hook": "첫 데이트로 간 크루즈에서 / 버려진 여자의 반전 결말",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.boredpanda.com/woman-abandoned-by-man-on-first-date-cruise/",
+   "title": "첫 데이트로 간 크루즈에 홀로 버려진 여자의 반전"
   }
  },
  "archive": [
@@ -1918,6 +1929,15 @@
    "theme": "사연",
    "title": "폭우 속 강에서 보트 타다 집 앞에서 체포된 인플루언서",
    "seconds": 83,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261205_0453_ep099.mp4",
+   "ep": "ep099",
+   "theme": "사연",
+   "title": "첫 데이트로 간 크루즈에 홀로 버려진 여자의 반전",
+   "seconds": 78,
    "used": false
   }
  ],
@@ -3002,6 +3022,7 @@
  "publish_slots": [
   "2026-12-04T12:00:00+09:00",
   "2026-12-04T18:00:00+09:00",
-  "2026-12-05T12:00:00+09:00"
+  "2026-12-05T12:00:00+09:00",
+  "2026-12-05T18:00:00+09:00"
  ]
 }
