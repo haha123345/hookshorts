@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 97,
+ "episode": 98,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -99,7 +99,8 @@
   "https://www.goodnewsnetwork.org/dave-jacobson-letters-from-gloucester-project/",
   "https://www.upworthy.com/paul-mccartney-woke-up-with-a-melody-in-his-head-he-spent-weeks-asking-if-it-belonged-to-someone/",
   "https://www.upworthy.com/one-american-apple-pie-recipe-has-no-apples-the-secret-is-sitting-in-the-cracker-aisle/",
-  "https://www.upworthy.com/in-1985-after-a-pianist-canceled-johnny-carson-asked-an-audience-member-to-play-he-was-magical-ex1/"
+  "https://www.upworthy.com/in-1985-after-a-pianist-canceled-johnny-carson-asked-an-audience-member-to-play-he-was-magical-ex1/",
+  "https://www.boredpanda.com/influencer-jake-hillhouse-social-media-stunt-la-river-helicopter-rescue-karma/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1051,6 +1052,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/in-1985-after-a-pianist-canceled-johnny-carson-asked-an-audience-member-to-play-he-was-magical-ex1/",
    "title": "토크쇼 생방송에 슬리퍼 신고 나간 남자의 정체"
+  },
+  "ep098": {
+   "date": "2026-12-04 16:50",
+   "seconds": 83,
+   "theme": "사연",
+   "hook": "폭우 속 강물에 뛰어든 남자가 / 집 앞에서 체포된 황당한 이유",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.boredpanda.com/influencer-jake-hillhouse-social-media-stunt-la-river-helicopter-rescue-karma/",
+   "title": "폭우 속 강에서 보트 타다 집 앞에서 체포된 인플루언서"
   }
  },
  "archive": [
@@ -1898,6 +1909,15 @@
    "theme": "사연",
    "title": "토크쇼 생방송에 슬리퍼 신고 나간 남자의 정체",
    "seconds": 69,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261205_0151_ep098.mp4",
+   "ep": "ep098",
+   "theme": "사연",
+   "title": "폭우 속 강에서 보트 타다 집 앞에서 체포된 인플루언서",
+   "seconds": 83,
    "used": false
   }
  ],
@@ -2980,8 +3000,8 @@
   ]
  },
  "publish_slots": [
-  "2026-12-03T21:00:00+09:00",
   "2026-12-04T12:00:00+09:00",
-  "2026-12-04T18:00:00+09:00"
+  "2026-12-04T18:00:00+09:00",
+  "2026-12-05T12:00:00+09:00"
  ]
 }
