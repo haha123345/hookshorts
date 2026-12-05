@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 101,
+ "episode": 102,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -103,7 +103,8 @@
   "https://www.boredpanda.com/influencer-jake-hillhouse-social-media-stunt-la-river-helicopter-rescue-karma/",
   "https://www.boredpanda.com/woman-abandoned-by-man-on-first-date-cruise/",
   "https://www.upworthy.com/nazis-left-45-jews-behind-after-a-doctor-diagnosed-them-with-k-syndrome-the-disease-doesnt-exist/",
-  "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/"
+  "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/",
+  "https://www.upworthy.com/a-first-grader-chose-2pacs-dear-mama-for-his-talent-show-his-mom-knew-why/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1095,6 +1096,16 @@
    "channels": [],
    "story": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/",
    "title": "졸업식 무대에 학위복을 입고 등장한 박사 강아지의 정체"
+  },
+  "ep102": {
+   "date": "2026-12-05 19:19",
+   "seconds": 77,
+   "theme": "사연",
+   "hook": "장기자랑에 나온 1학년이 / 힙합을 부른 진짜 이유",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/a-first-grader-chose-2pacs-dear-mama-for-his-talent-show-his-mom-knew-why/",
+   "title": "초등학교 장기자랑에서 힙합 부른 1학년의 비밀"
   }
  },
  "archive": [
@@ -1978,6 +1989,15 @@
    "theme": "사연",
    "title": "졸업식 무대에 학위복을 입고 등장한 박사 강아지의 정체",
    "seconds": 82,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261206_0419_ep102.mp4",
+   "ep": "ep102",
+   "theme": "사연",
+   "title": "초등학교 장기자랑에서 힙합 부른 1학년의 비밀",
+   "seconds": 77,
    "used": false
   }
  ],
@@ -3063,6 +3083,7 @@
   "2026-12-05T12:00:00+09:00",
   "2026-12-05T18:00:00+09:00",
   "2026-12-05T21:00:00+09:00",
-  "2026-12-06T12:00:00+09:00"
+  "2026-12-06T12:00:00+09:00",
+  "2026-12-06T18:00:00+09:00"
  ]
 }
