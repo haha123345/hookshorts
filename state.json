@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 100,
+ "episode": 101,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -102,7 +102,8 @@
   "https://www.upworthy.com/in-1985-after-a-pianist-canceled-johnny-carson-asked-an-audience-member-to-play-he-was-magical-ex1/",
   "https://www.boredpanda.com/influencer-jake-hillhouse-social-media-stunt-la-river-helicopter-rescue-karma/",
   "https://www.boredpanda.com/woman-abandoned-by-man-on-first-date-cruise/",
-  "https://www.upworthy.com/nazis-left-45-jews-behind-after-a-doctor-diagnosed-them-with-k-syndrome-the-disease-doesnt-exist/"
+  "https://www.upworthy.com/nazis-left-45-jews-behind-after-a-doctor-diagnosed-them-with-k-syndrome-the-disease-doesnt-exist/",
+  "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1084,6 +1085,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/nazis-left-45-jews-behind-after-a-doctor-diagnosed-them-with-k-syndrome-the-disease-doesnt-exist/",
    "title": "나치를 도망치게 만든 의사의 가짜 전염병"
+  },
+  "ep101": {
+   "date": "2026-12-05 16:52",
+   "seconds": 82,
+   "theme": "사연",
+   "hook": "남색 학위복을 입고 나타난 / 강아지가 받은 특별한 학위",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/",
+   "title": "졸업식 무대에 학위복을 입고 등장한 박사 강아지의 정체"
   }
  },
  "archive": [
@@ -1958,6 +1969,15 @@
    "theme": "사연",
    "title": "나치를 도망치게 만든 의사의 가짜 전염병",
    "seconds": 78,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261206_0152_ep101.mp4",
+   "ep": "ep101",
+   "theme": "사연",
+   "title": "졸업식 무대에 학위복을 입고 등장한 박사 강아지의 정체",
+   "seconds": 82,
    "used": false
   }
  ],
@@ -3042,6 +3062,7 @@
  "publish_slots": [
   "2026-12-05T12:00:00+09:00",
   "2026-12-05T18:00:00+09:00",
-  "2026-12-05T21:00:00+09:00"
+  "2026-12-05T21:00:00+09:00",
+  "2026-12-06T12:00:00+09:00"
  ]
 }
