@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 99,
+ "episode": 100,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -101,7 +101,8 @@
   "https://www.upworthy.com/one-american-apple-pie-recipe-has-no-apples-the-secret-is-sitting-in-the-cracker-aisle/",
   "https://www.upworthy.com/in-1985-after-a-pianist-canceled-johnny-carson-asked-an-audience-member-to-play-he-was-magical-ex1/",
   "https://www.boredpanda.com/influencer-jake-hillhouse-social-media-stunt-la-river-helicopter-rescue-karma/",
-  "https://www.boredpanda.com/woman-abandoned-by-man-on-first-date-cruise/"
+  "https://www.boredpanda.com/woman-abandoned-by-man-on-first-date-cruise/",
+  "https://www.upworthy.com/nazis-left-45-jews-behind-after-a-doctor-diagnosed-them-with-k-syndrome-the-disease-doesnt-exist/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1073,6 +1074,16 @@
    "channels": [],
    "story": "https://www.boredpanda.com/woman-abandoned-by-man-on-first-date-cruise/",
    "title": "첫 데이트로 간 크루즈에 홀로 버려진 여자의 반전"
+  },
+  "ep100": {
+   "date": "2026-12-05 10:37",
+   "seconds": 78,
+   "theme": "사연",
+   "hook": "총 든 군인들이 덮치자 / 의사가 진단한 의문의 괴질",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/nazis-left-45-jews-behind-after-a-doctor-diagnosed-them-with-k-syndrome-the-disease-doesnt-exist/",
+   "title": "나치를 도망치게 만든 의사의 가짜 전염병"
   }
  },
  "archive": [
@@ -1937,6 +1948,15 @@
    "ep": "ep099",
    "theme": "사연",
    "title": "첫 데이트로 간 크루즈에 홀로 버려진 여자의 반전",
+   "seconds": 78,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261205_1938_ep100.mp4",
+   "ep": "ep100",
+   "theme": "사연",
+   "title": "나치를 도망치게 만든 의사의 가짜 전염병",
    "seconds": 78,
    "used": false
   }
@@ -3020,9 +3040,8 @@
   ]
  },
  "publish_slots": [
-  "2026-12-04T12:00:00+09:00",
-  "2026-12-04T18:00:00+09:00",
   "2026-12-05T12:00:00+09:00",
-  "2026-12-05T18:00:00+09:00"
+  "2026-12-05T18:00:00+09:00",
+  "2026-12-05T21:00:00+09:00"
  ]
 }
