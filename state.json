@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 104,
+ "episode": 105,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -106,7 +106,8 @@
   "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/",
   "https://www.upworthy.com/a-first-grader-chose-2pacs-dear-mama-for-his-talent-show-his-mom-knew-why/",
   "https://www.upworthy.com/gate-agent-pays-flight-passenger-mom-ex1/",
-  "https://www.boredpanda.com/woman-climbs-stage-singer-rogerinho-concert-exposes-lying-partner/"
+  "https://www.boredpanda.com/woman-climbs-stage-singer-rogerinho-concert-exposes-lying-partner/",
+  "https://www.boredpanda.com/best-all-time-choosing-beggars/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1118,6 +1119,16 @@
    "channels": [],
    "story": "https://www.boredpanda.com/woman-climbs-stage-singer-rogerinho-concert-exposes-lying-partner/",
    "title": "콘서트 무대에 난입해 남편의 거짓말을 폭로한 아내"
+  },
+  "ep105": {
+   "date": "2026-12-06 19:19",
+   "seconds": 79,
+   "theme": "사연",
+   "hook": "공짜로 태워줬더니 차 낡았다고 / 타박하던 거지들의 역대급 결말",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.boredpanda.com/best-all-time-choosing-beggars/",
+   "title": "공짜로 태워줬더니 차가 낡았다고 화낸 사람들의 역대급 결말"
   }
  },
  "archive": [
@@ -3113,6 +3124,7 @@
   "2026-12-06T12:00:00+09:00",
   "2026-12-06T18:00:00+09:00",
   "2026-12-06T21:00:00+09:00",
-  "2026-12-07T12:00:00+09:00"
+  "2026-12-07T12:00:00+09:00",
+  "2026-12-07T18:00:00+09:00"
  ]
 }
