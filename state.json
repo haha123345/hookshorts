@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 102,
+ "episode": 103,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -104,7 +104,8 @@
   "https://www.boredpanda.com/woman-abandoned-by-man-on-first-date-cruise/",
   "https://www.upworthy.com/nazis-left-45-jews-behind-after-a-doctor-diagnosed-them-with-k-syndrome-the-disease-doesnt-exist/",
   "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/",
-  "https://www.upworthy.com/a-first-grader-chose-2pacs-dear-mama-for-his-talent-show-his-mom-knew-why/"
+  "https://www.upworthy.com/a-first-grader-chose-2pacs-dear-mama-for-his-talent-show-his-mom-knew-why/",
+  "https://www.upworthy.com/gate-agent-pays-flight-passenger-mom-ex1/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -3080,10 +3081,9 @@
   ]
  },
  "publish_slots": [
-  "2026-12-05T12:00:00+09:00",
-  "2026-12-05T18:00:00+09:00",
   "2026-12-05T21:00:00+09:00",
   "2026-12-06T12:00:00+09:00",
-  "2026-12-06T18:00:00+09:00"
+  "2026-12-06T18:00:00+09:00",
+  "2026-12-06T21:00:00+09:00"
  ]
 }
