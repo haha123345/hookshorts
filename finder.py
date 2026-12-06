@@ -33,7 +33,7 @@ CLIP_DIR = INPUT_DIR / "clips"
 OUTPUT_DIR = BASE / "output"
 STATE_PATH = BASE / "state.json"
 CONFIG_PATH = BASE / "config.json"
-VERSION = "v25.4 (예약 실행이 늦어도 12·18·21시 공개 칸을 빈 칸부터 채움·막힌 Guardian 피드 제거·주간 분석 목록에 '데이터 부족' 문구 금지)"
+VERSION = "v25.5 (텔레그램 연결 끊김 재시도·알림 실패로 영상 잃지 않게·매번 실패하던 OddityCentral 피드 제거)"
 
 
 # ================================================================ 설정/상태
@@ -80,8 +80,20 @@ class Telegram:
         self.state = state
 
     def call(self, method, files=None, timeout=60, **params):
-        r = requests.post(self.base + method, data=params, files=files, timeout=timeout)
-        data = r.json()
+        # 텔레그램 서버 연결이 잠깐 끊겨도(Connection reset 등) 영상 제작 전체가 실패하지 않게 3번까지 재시도
+        for attempt in range(3):
+            try:
+                if files and attempt:
+                    for fobj in files.values():
+                        fobj.seek(0)
+                r = requests.post(self.base + method, data=params, files=files, timeout=timeout)
+                data = r.json()
+                break
+            except (requests.RequestException, ValueError) as e:
+                if attempt == 2:
+                    raise
+                print(f"   (텔레그램 연결 끊김 → {5 * (attempt + 1)}초 뒤 다시: {str(e)[:80]})")
+                time.sleep(5 * (attempt + 1))
         if not data.get("ok"):
             raise RuntimeError(f"텔레그램 오류({method}): {data.get('description')}")
         return data["result"]
@@ -123,9 +135,14 @@ class Telegram:
                     return
 
     def send(self, text):
+        """알림 메시지 — 보내기에 실패해도 영상 제작은 계속 (알림 실패로 영상을 잃지 않게)"""
         for i in range(0, len(text), 4000):   # 텔레그램 글자 수 제한
-            self.call("sendMessage", chat_id=self.state["chat_id"], text=text[i:i + 4000],
-                      disable_web_page_preview="true")
+            try:
+                self.call("sendMessage", chat_id=self.state["chat_id"], text=text[i:i + 4000],
+                          disable_web_page_preview="true")
+            except Exception as e:
+                print(f"   (텔레그램 메시지 전송 실패, 계속 진행: {str(e)[:120]})")
+                return
 
     def photo(self, url, caption):
         try:
@@ -134,10 +151,14 @@ class Telegram:
             self.send(caption)
 
     def video(self, path, caption):
-        with open(path, "rb") as f:
-            self.call("sendVideo", files={"video": f}, timeout=600,
-                      chat_id=self.state["chat_id"], caption=caption[:1000],
-                      supports_streaming="true")
+        try:
+            with open(path, "rb") as f:
+                self.call("sendVideo", files={"video": f}, timeout=600,
+                          chat_id=self.state["chat_id"], caption=caption[:1000],
+                          supports_streaming="true")
+        except Exception as e:   # 영상 미리보기 전송 실패는 치명적이지 않음 (업로드·보관은 계속)
+            print(f"   (텔레그램 영상 전송 실패, 계속 진행: {str(e)[:120]})")
+            self.send(caption)
 
     def poll(self, timeout=50):
         """지금까지 온 내 메시지들 (최대 timeout초 기다림)"""
