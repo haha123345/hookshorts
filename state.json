@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 103,
+ "episode": 104,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -105,7 +105,8 @@
   "https://www.upworthy.com/nazis-left-45-jews-behind-after-a-doctor-diagnosed-them-with-k-syndrome-the-disease-doesnt-exist/",
   "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/",
   "https://www.upworthy.com/a-first-grader-chose-2pacs-dear-mama-for-his-talent-show-his-mom-knew-why/",
-  "https://www.upworthy.com/gate-agent-pays-flight-passenger-mom-ex1/"
+  "https://www.upworthy.com/gate-agent-pays-flight-passenger-mom-ex1/",
+  "https://www.boredpanda.com/woman-climbs-stage-singer-rogerinho-concert-exposes-lying-partner/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1107,6 +1108,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/a-first-grader-chose-2pacs-dear-mama-for-his-talent-show-his-mom-knew-why/",
    "title": "초등학교 장기자랑에서 힙합 부른 1학년의 비밀"
+  },
+  "ep104": {
+   "date": "2026-12-06 16:55",
+   "seconds": 79,
+   "theme": "사연",
+   "hook": "콘서트 무대에 오른 아내가 / 모든 관객에게 폭로한 거짓말",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.boredpanda.com/woman-climbs-stage-singer-rogerinho-concert-exposes-lying-partner/",
+   "title": "콘서트 무대에 난입해 남편의 거짓말을 폭로한 아내"
   }
  },
  "archive": [
@@ -2000,6 +2011,15 @@
    "title": "초등학교 장기자랑에서 힙합 부른 1학년의 비밀",
    "seconds": 77,
    "used": true
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261207_0155_ep104.mp4",
+   "ep": "ep104",
+   "theme": "사연",
+   "title": "콘서트 무대에 난입해 남편의 거짓말을 폭로한 아내",
+   "seconds": 79,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -3090,9 +3110,9 @@
   ]
  },
  "publish_slots": [
-  "2026-12-05T21:00:00+09:00",
   "2026-12-06T12:00:00+09:00",
   "2026-12-06T18:00:00+09:00",
-  "2026-12-06T21:00:00+09:00"
+  "2026-12-06T21:00:00+09:00",
+  "2026-12-07T12:00:00+09:00"
  ]
 }
