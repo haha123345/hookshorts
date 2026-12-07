@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 106,
+ "episode": 107,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -108,7 +108,8 @@
   "https://www.upworthy.com/gate-agent-pays-flight-passenger-mom-ex1/",
   "https://www.boredpanda.com/woman-climbs-stage-singer-rogerinho-concert-exposes-lying-partner/",
   "https://www.boredpanda.com/best-all-time-choosing-beggars/",
-  "https://www.upworthy.com/someone-called-the-police-on-a-homeless-man-with-a-baby-turns-out-hes-just-a-very-tired-dad-ex1-2/"
+  "https://www.upworthy.com/someone-called-the-police-on-a-homeless-man-with-a-baby-turns-out-hes-just-a-very-tired-dad-ex1-2/",
+  "https://www.goodnewsnetwork.org/pub-turns-car-crash-damage-into-hilarious-festive-display/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1140,6 +1141,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/someone-called-the-police-on-a-homeless-man-with-a-baby-turns-out-hes-just-a-very-tired-dad-ex1-2/",
    "title": "아기 안고 산책하다 노숙자로 신고당한 아빠의 반전"
+  },
+  "ep107": {
+   "date": "2026-12-07 21:35",
+   "seconds": 70,
+   "theme": "사연",
+   "hook": "영국 에식스의 술집 벽으로 / 차가 돌진하자 대반전이!",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.goodnewsnetwork.org/pub-turns-car-crash-damage-into-hilarious-festive-display/",
+   "title": "차 박힌 술집 벽을 크리스마스 장식으로 바꾼 사연"
   }
  },
  "archive": [
@@ -2050,6 +2061,15 @@
    "theme": "사연",
    "title": "아기 안고 산책하다 노숙자로 신고당한 아빠의 반전",
    "seconds": 78,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261208_0636_ep107.mp4",
+   "ep": "ep107",
+   "theme": "사연",
+   "title": "차 박힌 술집 벽을 크리스마스 장식으로 바꾼 사연",
+   "seconds": 70,
    "used": false
   }
  ],
@@ -3138,9 +3158,9 @@
   "avoid": []
  },
  "publish_slots": [
-  "2026-12-06T21:00:00+09:00",
   "2026-12-07T12:00:00+09:00",
   "2026-12-07T18:00:00+09:00",
-  "2026-12-08T12:00:00+09:00"
+  "2026-12-08T12:00:00+09:00",
+  "2026-12-08T18:00:00+09:00"
  ]
 }
