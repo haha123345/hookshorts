@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 110,
+ "episode": 111,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -112,7 +112,8 @@
   "https://www.goodnewsnetwork.org/pub-turns-car-crash-damage-into-hilarious-festive-display/",
   "https://www.upworthy.com/pn-chessboxing-team-usa-world-championship-istanbul/",
   "https://www.upworthy.com/teacher-lets-kindergarteners-choose-their-name-for-a-day-their-choices-are-delightfully-unhinged-ex1/",
-  "https://www.goodnewsnetwork.org/charity-swaps-tuition-fees-for-coconuts-so-every-islander-can-afford-school/"
+  "https://www.goodnewsnetwork.org/charity-swaps-tuition-fees-for-coconuts-so-every-islander-can-afford-school/",
+  "https://www.upworthy.com/kindergartener-tries-skip-school-ex1/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1184,6 +1185,16 @@
    "channels": [],
    "story": "https://www.goodnewsnetwork.org/charity-swaps-tuition-fees-for-coconuts-so-every-islander-can-afford-school/",
    "title": "학비 대신 코코넛을 받자 섬에서 벌어진 일"
+  },
+  "ep111": {
+   "date": "2026-12-08 22:25",
+   "seconds": 74,
+   "theme": "사연",
+   "hook": "유치원생 딸이 남긴 / 굵직한 아빠 목소리",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/kindergartener-tries-skip-school-ex1/",
+   "title": "유치원 결석 전화에 녹음된 아빠 목소리의 비밀"
   }
  },
  "archive": [
@@ -2130,6 +2141,15 @@
    "theme": "사연",
    "title": "학비 대신 코코넛을 받자 섬에서 벌어진 일",
    "seconds": 75,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261209_0726_ep111.mp4",
+   "ep": "ep111",
+   "theme": "사연",
+   "title": "유치원 결석 전화에 녹음된 아빠 목소리의 비밀",
+   "seconds": 74,
    "used": false
   }
  ],
@@ -3222,6 +3242,7 @@
   "2026-12-08T18:00:00+09:00",
   "2026-12-08T21:00:00+09:00",
   "2026-12-09T12:00:00+09:00",
-  "2026-12-09T18:00:00+09:00"
+  "2026-12-09T18:00:00+09:00",
+  "2026-12-09T21:00:00+09:00"
  ]
 }
