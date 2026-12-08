@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 108,
+ "episode": 109,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -110,7 +110,8 @@
   "https://www.boredpanda.com/best-all-time-choosing-beggars/",
   "https://www.upworthy.com/someone-called-the-police-on-a-homeless-man-with-a-baby-turns-out-hes-just-a-very-tired-dad-ex1-2/",
   "https://www.goodnewsnetwork.org/pub-turns-car-crash-damage-into-hilarious-festive-display/",
-  "https://www.upworthy.com/pn-chessboxing-team-usa-world-championship-istanbul/"
+  "https://www.upworthy.com/pn-chessboxing-team-usa-world-championship-istanbul/",
+  "https://www.upworthy.com/teacher-lets-kindergarteners-choose-their-name-for-a-day-their-choices-are-delightfully-unhinged-ex1/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1162,6 +1163,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/pn-chessboxing-team-usa-world-championship-istanbul/",
    "title": "복싱 3분 버티고 펀치 대신 체스 둔 사연"
+  },
+  "ep109": {
+   "date": "2026-12-08 13:17",
+   "seconds": 71,
+   "theme": "사연",
+   "hook": "선생님이 부르는 / 황당한 이름의 정체",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/teacher-lets-kindergarteners-choose-their-name-for-a-day-their-choices-are-delightfully-unhinged-ex1/",
+   "title": "하루 동안 이름을 마음대로 바꾸라고 한 선생님"
   }
  },
  "archive": [
@@ -2090,6 +2101,15 @@
    "theme": "사연",
    "title": "복싱 3분 버티고 펀치 대신 체스 둔 사연",
    "seconds": 72,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261208_2217_ep109.mp4",
+   "ep": "ep109",
+   "theme": "사연",
+   "title": "하루 동안 이름을 마음대로 바꾸라고 한 선생님",
+   "seconds": 71,
    "used": false
   }
  ],
@@ -3178,10 +3198,9 @@
   "avoid": []
  },
  "publish_slots": [
-  "2026-12-07T12:00:00+09:00",
-  "2026-12-07T18:00:00+09:00",
   "2026-12-08T12:00:00+09:00",
   "2026-12-08T18:00:00+09:00",
-  "2026-12-08T21:00:00+09:00"
+  "2026-12-08T21:00:00+09:00",
+  "2026-12-09T12:00:00+09:00"
  ]
 }
