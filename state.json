@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 109,
+ "episode": 110,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -111,7 +111,8 @@
   "https://www.upworthy.com/someone-called-the-police-on-a-homeless-man-with-a-baby-turns-out-hes-just-a-very-tired-dad-ex1-2/",
   "https://www.goodnewsnetwork.org/pub-turns-car-crash-damage-into-hilarious-festive-display/",
   "https://www.upworthy.com/pn-chessboxing-team-usa-world-championship-istanbul/",
-  "https://www.upworthy.com/teacher-lets-kindergarteners-choose-their-name-for-a-day-their-choices-are-delightfully-unhinged-ex1/"
+  "https://www.upworthy.com/teacher-lets-kindergarteners-choose-their-name-for-a-day-their-choices-are-delightfully-unhinged-ex1/",
+  "https://www.goodnewsnetwork.org/charity-swaps-tuition-fees-for-coconuts-so-every-islander-can-afford-school/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1173,6 +1174,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/teacher-lets-kindergarteners-choose-their-name-for-a-day-their-choices-are-delightfully-unhinged-ex1/",
    "title": "하루 동안 이름을 마음대로 바꾸라고 한 선생님"
+  },
+  "ep110": {
+   "date": "2026-12-08 20:09",
+   "seconds": 75,
+   "theme": "사연",
+   "hook": "학비 못 내던 아이들이 / 코코넛 들고 학교 간 이유",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.goodnewsnetwork.org/charity-swaps-tuition-fees-for-coconuts-so-every-islander-can-afford-school/",
+   "title": "학비 대신 코코넛을 받자 섬에서 벌어진 일"
   }
  },
  "archive": [
@@ -2110,6 +2121,15 @@
    "theme": "사연",
    "title": "하루 동안 이름을 마음대로 바꾸라고 한 선생님",
    "seconds": 71,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261209_0509_ep110.mp4",
+   "ep": "ep110",
+   "theme": "사연",
+   "title": "학비 대신 코코넛을 받자 섬에서 벌어진 일",
+   "seconds": 75,
    "used": false
   }
  ],
@@ -3201,6 +3221,7 @@
   "2026-12-08T12:00:00+09:00",
   "2026-12-08T18:00:00+09:00",
   "2026-12-08T21:00:00+09:00",
-  "2026-12-09T12:00:00+09:00"
+  "2026-12-09T12:00:00+09:00",
+  "2026-12-09T18:00:00+09:00"
  ]
 }
