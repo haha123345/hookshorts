@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 111,
+ "episode": 112,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -113,7 +113,8 @@
   "https://www.upworthy.com/pn-chessboxing-team-usa-world-championship-istanbul/",
   "https://www.upworthy.com/teacher-lets-kindergarteners-choose-their-name-for-a-day-their-choices-are-delightfully-unhinged-ex1/",
   "https://www.goodnewsnetwork.org/charity-swaps-tuition-fees-for-coconuts-so-every-islander-can-afford-school/",
-  "https://www.upworthy.com/kindergartener-tries-skip-school-ex1/"
+  "https://www.upworthy.com/kindergartener-tries-skip-school-ex1/",
+  "https://www.upworthy.com/a-watchmaker-left-lincoln-a-hidden-message-a-museum-finally-opened-the-watch-to-read-it/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1195,6 +1196,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/kindergartener-tries-skip-school-ex1/",
    "title": "유치원 결석 전화에 녹음된 아빠 목소리의 비밀"
+  },
+  "ep112": {
+   "date": "2026-12-09 14:46",
+   "seconds": 81,
+   "theme": "사연",
+   "hook": "148년 된 대통령 시계에서 / 비밀 낙서가 발견됐다",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/a-watchmaker-left-lincoln-a-hidden-message-a-museum-finally-opened-the-watch-to-read-it/",
+   "title": "대통령도 죽을 때까지 몰랐던 금시계 속 비밀 낙서"
   }
  },
  "archive": [
@@ -2150,6 +2161,15 @@
    "theme": "사연",
    "title": "유치원 결석 전화에 녹음된 아빠 목소리의 비밀",
    "seconds": 74,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261209_2346_ep112.mp4",
+   "ep": "ep112",
+   "theme": "사연",
+   "title": "대통령도 죽을 때까지 몰랐던 금시계 속 비밀 낙서",
+   "seconds": 81,
    "used": false
   }
  ],
@@ -3238,11 +3258,9 @@
   "avoid": []
  },
  "publish_slots": [
-  "2026-12-08T12:00:00+09:00",
-  "2026-12-08T18:00:00+09:00",
-  "2026-12-08T21:00:00+09:00",
   "2026-12-09T12:00:00+09:00",
   "2026-12-09T18:00:00+09:00",
-  "2026-12-09T21:00:00+09:00"
+  "2026-12-09T21:00:00+09:00",
+  "2026-12-10T12:00:00+09:00"
  ]
 }
