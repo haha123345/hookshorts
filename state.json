@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 112,
+ "episode": 113,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -114,7 +114,8 @@
   "https://www.upworthy.com/teacher-lets-kindergarteners-choose-their-name-for-a-day-their-choices-are-delightfully-unhinged-ex1/",
   "https://www.goodnewsnetwork.org/charity-swaps-tuition-fees-for-coconuts-so-every-islander-can-afford-school/",
   "https://www.upworthy.com/kindergartener-tries-skip-school-ex1/",
-  "https://www.upworthy.com/a-watchmaker-left-lincoln-a-hidden-message-a-museum-finally-opened-the-watch-to-read-it/"
+  "https://www.upworthy.com/a-watchmaker-left-lincoln-a-hidden-message-a-museum-finally-opened-the-watch-to-read-it/",
+  "https://www.upworthy.com/a-woman-was-stuck-in-her-cowboy-boots-for-2-hours-then-her-doordash-driver-came-to-the-rescue/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1206,6 +1207,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/a-watchmaker-left-lincoln-a-hidden-message-a-museum-finally-opened-the-watch-to-read-it/",
    "title": "대통령도 죽을 때까지 몰랐던 금시계 속 비밀 낙서"
+  },
+  "ep113": {
+   "date": "2026-12-09 23:11",
+   "seconds": 75,
+   "theme": "사연",
+   "hook": "부츠에 발이 끼어버린 / 여성을 구해낸 배달원",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/a-woman-was-stuck-in-her-cowboy-boots-for-2-hours-then-her-doordash-driver-came-to-the-rescue/",
+   "title": "부츠에 발이 끼어 2시간 동안 갇힌 여성을 구한 배달원"
   }
  },
  "archive": [
@@ -2170,6 +2181,15 @@
    "theme": "사연",
    "title": "대통령도 죽을 때까지 몰랐던 금시계 속 비밀 낙서",
    "seconds": 81,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261210_0811_ep113.mp4",
+   "ep": "ep113",
+   "theme": "사연",
+   "title": "부츠에 발이 끼어 2시간 동안 갇힌 여성을 구한 배달원",
+   "seconds": 75,
    "used": false
   }
  ],
@@ -3261,6 +3281,7 @@
   "2026-12-09T12:00:00+09:00",
   "2026-12-09T18:00:00+09:00",
   "2026-12-09T21:00:00+09:00",
-  "2026-12-10T12:00:00+09:00"
+  "2026-12-10T12:00:00+09:00",
+  "2026-12-10T18:00:00+09:00"
  ]
 }
