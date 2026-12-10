@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 113,
+ "episode": 114,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -115,7 +115,8 @@
   "https://www.goodnewsnetwork.org/charity-swaps-tuition-fees-for-coconuts-so-every-islander-can-afford-school/",
   "https://www.upworthy.com/kindergartener-tries-skip-school-ex1/",
   "https://www.upworthy.com/a-watchmaker-left-lincoln-a-hidden-message-a-museum-finally-opened-the-watch-to-read-it/",
-  "https://www.upworthy.com/a-woman-was-stuck-in-her-cowboy-boots-for-2-hours-then-her-doordash-driver-came-to-the-rescue/"
+  "https://www.upworthy.com/a-woman-was-stuck-in-her-cowboy-boots-for-2-hours-then-her-doordash-driver-came-to-the-rescue/",
+  "https://www.boredpanda.com/grandfather-grandson-memorial-tattoo-backlash/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1217,6 +1218,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/a-woman-was-stuck-in-her-cowboy-boots-for-2-hours-then-her-doordash-driver-came-to-the-rescue/",
    "title": "부츠에 발이 끼어 2시간 동안 갇힌 여성을 구한 배달원"
+  },
+  "ep114": {
+   "date": "2026-12-10 01:31",
+   "seconds": 75,
+   "theme": "사연",
+   "hook": "손주를 위해 새긴 문신이 / 대형 참사가 된 이유",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.boredpanda.com/grandfather-grandson-memorial-tattoo-backlash/",
+   "title": "손주를 생각하며 문신을 새긴 할아버지의 최후"
   }
  },
  "archive": [
@@ -2189,6 +2200,15 @@
    "ep": "ep113",
    "theme": "사연",
    "title": "부츠에 발이 끼어 2시간 동안 갇힌 여성을 구한 배달원",
+   "seconds": 75,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261210_1031_ep114.mp4",
+   "ep": "ep114",
+   "theme": "사연",
+   "title": "손주를 생각하며 문신을 새긴 할아버지의 최후",
    "seconds": 75,
    "used": false
   }
@@ -3282,6 +3302,7 @@
   "2026-12-09T18:00:00+09:00",
   "2026-12-09T21:00:00+09:00",
   "2026-12-10T12:00:00+09:00",
-  "2026-12-10T18:00:00+09:00"
+  "2026-12-10T18:00:00+09:00",
+  "2026-12-10T21:00:00+09:00"
  ]
 }
