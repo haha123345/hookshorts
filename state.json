@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 115,
+ "episode": 116,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -117,7 +117,8 @@
   "https://www.upworthy.com/a-watchmaker-left-lincoln-a-hidden-message-a-museum-finally-opened-the-watch-to-read-it/",
   "https://www.upworthy.com/a-woman-was-stuck-in-her-cowboy-boots-for-2-hours-then-her-doordash-driver-came-to-the-rescue/",
   "https://www.boredpanda.com/grandfather-grandson-memorial-tattoo-backlash/",
-  "https://www.boredpanda.com/restaurant-the-ivy-breaks-silence-nicky-hilton-lobster-salad/"
+  "https://www.boredpanda.com/restaurant-the-ivy-breaks-silence-nicky-hilton-lobster-salad/",
+  "https://www.boredpanda.com/mexico-ferrero-rocher-joke-pharmacy-worker-fired-from-job/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1239,6 +1240,16 @@
    "channels": [],
    "story": "https://www.boredpanda.com/restaurant-the-ivy-breaks-silence-nicky-hilton-lobster-salad/",
    "title": "남이 사준 밥값에 훈수 뒀다 저격당한 억만장자 상속녀"
+  },
+  "ep116": {
+   "date": "2026-12-11 01:08",
+   "seconds": 79,
+   "theme": "사연",
+   "hook": "쓰레기 상자 하나 올렸다가 / 하루아침에 해고당한 이유",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.boredpanda.com/mexico-ferrero-rocher-joke-pharmacy-worker-fired-from-job/",
+   "title": "쓰레기 상자 하나 때문에 회사에서 쫓겨난 여성의 황당한 실화"
   }
  },
  "archive": [
@@ -2230,6 +2241,15 @@
    "theme": "사연",
    "title": "남이 사준 밥값에 훈수 뒀다 저격당한 억만장자 상속녀",
    "seconds": 85,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261211_1008_ep116.mp4",
+   "ep": "ep116",
+   "theme": "사연",
+   "title": "쓰레기 상자 하나 때문에 회사에서 쫓겨난 여성의 황당한 실화",
+   "seconds": 79,
    "used": false
   }
  ],
@@ -3321,6 +3341,7 @@
   "2026-12-10T12:00:00+09:00",
   "2026-12-10T18:00:00+09:00",
   "2026-12-10T21:00:00+09:00",
-  "2026-12-11T12:00:00+09:00"
+  "2026-12-11T12:00:00+09:00",
+  "2026-12-11T18:00:00+09:00"
  ]
 }
