@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 116,
+ "episode": 117,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -118,7 +118,8 @@
   "https://www.upworthy.com/a-woman-was-stuck-in-her-cowboy-boots-for-2-hours-then-her-doordash-driver-came-to-the-rescue/",
   "https://www.boredpanda.com/grandfather-grandson-memorial-tattoo-backlash/",
   "https://www.boredpanda.com/restaurant-the-ivy-breaks-silence-nicky-hilton-lobster-salad/",
-  "https://www.boredpanda.com/mexico-ferrero-rocher-joke-pharmacy-worker-fired-from-job/"
+  "https://www.boredpanda.com/mexico-ferrero-rocher-joke-pharmacy-worker-fired-from-job/",
+  "https://www.goodnewsnetwork.org/over-100-cave-bear-skeletons-found-in-sensational-discovery-by-alpine-guide/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1250,6 +1251,16 @@
    "channels": [],
    "story": "https://www.boredpanda.com/mexico-ferrero-rocher-joke-pharmacy-worker-fired-from-job/",
    "title": "쓰레기 상자 하나 때문에 회사에서 쫓겨난 여성의 황당한 실화"
+  },
+  "ep117": {
+   "date": "2026-12-11 04:25",
+   "seconds": 79,
+   "theme": "사연",
+   "hook": "3천 미터 벼랑 끝에서 / 발견된 거대 뼈의 정체",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.goodnewsnetwork.org/over-100-cave-bear-skeletons-found-in-sensational-discovery-by-alpine-guide/",
+   "title": "3천 미터 절벽 동굴, 거대 곰 유골 100마리의 비밀"
   }
  },
  "archive": [
@@ -2249,6 +2260,15 @@
    "ep": "ep116",
    "theme": "사연",
    "title": "쓰레기 상자 하나 때문에 회사에서 쫓겨난 여성의 황당한 실화",
+   "seconds": 79,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261211_1325_ep117.mp4",
+   "ep": "ep117",
+   "theme": "사연",
+   "title": "3천 미터 절벽 동굴, 거대 곰 유골 100마리의 비밀",
    "seconds": 79,
    "used": false
   }
@@ -3338,10 +3358,10 @@
   "avoid": []
  },
  "publish_slots": [
-  "2026-12-10T12:00:00+09:00",
   "2026-12-10T18:00:00+09:00",
   "2026-12-10T21:00:00+09:00",
   "2026-12-11T12:00:00+09:00",
-  "2026-12-11T18:00:00+09:00"
+  "2026-12-11T18:00:00+09:00",
+  "2026-12-11T21:00:00+09:00"
  ]
 }
