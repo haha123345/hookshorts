@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 117,
+ "episode": 118,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -119,7 +119,8 @@
   "https://www.boredpanda.com/grandfather-grandson-memorial-tattoo-backlash/",
   "https://www.boredpanda.com/restaurant-the-ivy-breaks-silence-nicky-hilton-lobster-salad/",
   "https://www.boredpanda.com/mexico-ferrero-rocher-joke-pharmacy-worker-fired-from-job/",
-  "https://www.goodnewsnetwork.org/over-100-cave-bear-skeletons-found-in-sensational-discovery-by-alpine-guide/"
+  "https://www.goodnewsnetwork.org/over-100-cave-bear-skeletons-found-in-sensational-discovery-by-alpine-guide/",
+  "https://www.goodnewsnetwork.org/after-classrooms-gingerbread-man-escapes-dozens-of-letters-arrive-showing-where-hes-been-look/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1261,6 +1262,16 @@
    "channels": [],
    "story": "https://www.goodnewsnetwork.org/over-100-cave-bear-skeletons-found-in-sensational-discovery-by-alpine-guide/",
    "title": "3천 미터 절벽 동굴, 거대 곰 유골 100마리의 비밀"
+  },
+  "ep118": {
+   "date": "2026-12-11 18:03",
+   "seconds": 77,
+   "theme": "사연",
+   "hook": "유치원 오븐에서 도망친 / 생강빵 인형이 보낸 편지들",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.goodnewsnetwork.org/after-classrooms-gingerbread-man-escapes-dozens-of-letters-arrive-showing-where-hes-been-look/",
+   "title": "오븐에서 탈출한 생강빵 인형이 전 세계에서 보낸 편지들"
   }
  },
  "archive": [
@@ -2270,6 +2281,15 @@
    "theme": "사연",
    "title": "3천 미터 절벽 동굴, 거대 곰 유골 100마리의 비밀",
    "seconds": 79,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261212_0304_ep118.mp4",
+   "ep": "ep118",
+   "theme": "사연",
+   "title": "오븐에서 탈출한 생강빵 인형이 전 세계에서 보낸 편지들",
+   "seconds": 77,
    "used": false
   }
  ],
@@ -3358,10 +3378,9 @@
   "avoid": []
  },
  "publish_slots": [
-  "2026-12-10T18:00:00+09:00",
-  "2026-12-10T21:00:00+09:00",
   "2026-12-11T12:00:00+09:00",
   "2026-12-11T18:00:00+09:00",
-  "2026-12-11T21:00:00+09:00"
+  "2026-12-11T21:00:00+09:00",
+  "2026-12-12T12:00:00+09:00"
  ]
 }
