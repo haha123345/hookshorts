@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 120,
+ "episode": 121,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -122,7 +122,8 @@
   "https://www.goodnewsnetwork.org/over-100-cave-bear-skeletons-found-in-sensational-discovery-by-alpine-guide/",
   "https://www.goodnewsnetwork.org/after-classrooms-gingerbread-man-escapes-dozens-of-letters-arrive-showing-where-hes-been-look/",
   "https://www.boredpanda.com/cybersecurity-expert-uses-ai-excuse-for-embarrassing-party-photos/",
-  "https://www.upworthy.com/in-1980-steve-martin-destroyed-a-tv-hosts-tie-to-show-the-difference-between-american-and-british-humor/"
+  "https://www.upworthy.com/in-1980-steve-martin-destroyed-a-tv-hosts-tie-to-show-the-difference-between-american-and-british-humor/",
+  "https://www.boredpanda.com/stepmom-demands-equal-christmas-gifts-stepsiblings/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1294,6 +1295,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/in-1980-steve-martin-destroyed-a-tv-hosts-tie-to-show-the-difference-between-american-and-british-humor/",
    "title": "생방송 중 MC 넥타이를 가위로 싹둑 잘라버린 진짜 이유"
+  },
+  "ep121": {
+   "date": "2026-12-12 16:53",
+   "seconds": 78,
+   "theme": "사연",
+   "hook": "16살이 알바비로 산 선물에 / 새엄마가 극대노한 사연",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.boredpanda.com/stepmom-demands-equal-christmas-gifts-stepsiblings/",
+   "title": "알바비로 동생들 선물 샀다가 새엄마한테 비난받은 16살"
   }
  },
  "archive": [
@@ -2329,6 +2340,15 @@
    "ep": "ep120",
    "theme": "사연",
    "title": "생방송 중 MC 넥타이를 가위로 싹둑 잘라버린 진짜 이유",
+   "seconds": 78,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261213_0153_ep121.mp4",
+   "ep": "ep121",
+   "theme": "사연",
+   "title": "알바비로 동생들 선물 샀다가 새엄마한테 비난받은 16살",
    "seconds": 78,
    "used": false
   }
@@ -3418,10 +3438,9 @@
   "avoid": []
  },
  "publish_slots": [
-  "2026-12-11T18:00:00+09:00",
-  "2026-12-11T21:00:00+09:00",
   "2026-12-12T12:00:00+09:00",
   "2026-12-12T18:00:00+09:00",
-  "2026-12-12T21:00:00+09:00"
+  "2026-12-12T21:00:00+09:00",
+  "2026-12-13T12:00:00+09:00"
  ]
 }
