@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 118,
+ "episode": 119,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -120,7 +120,8 @@
   "https://www.boredpanda.com/restaurant-the-ivy-breaks-silence-nicky-hilton-lobster-salad/",
   "https://www.boredpanda.com/mexico-ferrero-rocher-joke-pharmacy-worker-fired-from-job/",
   "https://www.goodnewsnetwork.org/over-100-cave-bear-skeletons-found-in-sensational-discovery-by-alpine-guide/",
-  "https://www.goodnewsnetwork.org/after-classrooms-gingerbread-man-escapes-dozens-of-letters-arrive-showing-where-hes-been-look/"
+  "https://www.goodnewsnetwork.org/after-classrooms-gingerbread-man-escapes-dozens-of-letters-arrive-showing-where-hes-been-look/",
+  "https://www.boredpanda.com/cybersecurity-expert-uses-ai-excuse-for-embarrassing-party-photos/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1272,6 +1273,16 @@
    "channels": [],
    "story": "https://www.goodnewsnetwork.org/after-classrooms-gingerbread-man-escapes-dozens-of-letters-arrive-showing-where-hes-been-look/",
    "title": "오븐에서 탈출한 생강빵 인형이 전 세계에서 보낸 편지들"
+  },
+  "ep119": {
+   "date": "2026-12-12 01:10",
+   "seconds": 78,
+   "theme": "사연",
+   "hook": "술 취한 사진을 숨기려고 / 손가락에 의수를 끼운 이유",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.boredpanda.com/cybersecurity-expert-uses-ai-excuse-for-embarrassing-party-photos/",
+   "title": "술 취한 흑역사 사진을 AI 합성이라고 우기려고 쓴 꾀"
   }
  },
  "archive": [
@@ -2290,6 +2301,15 @@
    "theme": "사연",
    "title": "오븐에서 탈출한 생강빵 인형이 전 세계에서 보낸 편지들",
    "seconds": 77,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261212_1010_ep119.mp4",
+   "ep": "ep119",
+   "theme": "사연",
+   "title": "술 취한 흑역사 사진을 AI 합성이라고 우기려고 쓴 꾀",
+   "seconds": 78,
    "used": false
   }
  ],
@@ -3381,6 +3401,7 @@
   "2026-12-11T12:00:00+09:00",
   "2026-12-11T18:00:00+09:00",
   "2026-12-11T21:00:00+09:00",
-  "2026-12-12T12:00:00+09:00"
+  "2026-12-12T12:00:00+09:00",
+  "2026-12-12T18:00:00+09:00"
  ]
 }
