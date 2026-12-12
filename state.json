@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 121,
+ "episode": 122,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -123,7 +123,8 @@
   "https://www.goodnewsnetwork.org/after-classrooms-gingerbread-man-escapes-dozens-of-letters-arrive-showing-where-hes-been-look/",
   "https://www.boredpanda.com/cybersecurity-expert-uses-ai-excuse-for-embarrassing-party-photos/",
   "https://www.upworthy.com/in-1980-steve-martin-destroyed-a-tv-hosts-tie-to-show-the-difference-between-american-and-british-humor/",
-  "https://www.boredpanda.com/stepmom-demands-equal-christmas-gifts-stepsiblings/"
+  "https://www.boredpanda.com/stepmom-demands-equal-christmas-gifts-stepsiblings/",
+  "https://www.upworthy.com/a-1920s-housewife-wrote-a-scathing-letter-complaining-that-radio-was-ruining-conversation/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1305,6 +1306,16 @@
    "channels": [],
    "story": "https://www.boredpanda.com/stepmom-demands-equal-christmas-gifts-stepsiblings/",
    "title": "알바비로 동생들 선물 샀다가 새엄마한테 비난받은 16살"
+  },
+  "ep122": {
+   "date": "2026-12-12 23:47",
+   "seconds": 79,
+   "theme": "사연",
+   "hook": "라디오만 켜면 조용히 하라던 / 100년 전 여성의 섬뜩한 예언",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/a-1920s-housewife-wrote-a-scathing-letter-complaining-that-radio-was-ruining-conversation/",
+   "title": "라디오 때문에 가족 대화가 끊겼다는 100년 전 편지의 정체"
   }
  },
  "archive": [
@@ -2350,6 +2361,15 @@
    "theme": "사연",
    "title": "알바비로 동생들 선물 샀다가 새엄마한테 비난받은 16살",
    "seconds": 78,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261213_0847_ep122.mp4",
+   "ep": "ep122",
+   "theme": "사연",
+   "title": "라디오 때문에 가족 대화가 끊겼다는 100년 전 편지의 정체",
+   "seconds": 79,
    "used": false
   }
  ],
@@ -3441,6 +3461,7 @@
   "2026-12-12T12:00:00+09:00",
   "2026-12-12T18:00:00+09:00",
   "2026-12-12T21:00:00+09:00",
-  "2026-12-13T12:00:00+09:00"
+  "2026-12-13T12:00:00+09:00",
+  "2026-12-13T18:00:00+09:00"
  ]
 }
