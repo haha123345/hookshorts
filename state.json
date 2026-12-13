@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 124,
+ "episode": 125,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -126,7 +126,8 @@
   "https://www.boredpanda.com/stepmom-demands-equal-christmas-gifts-stepsiblings/",
   "https://www.upworthy.com/a-1920s-housewife-wrote-a-scathing-letter-complaining-that-radio-was-ruining-conversation/",
   "https://www.upworthy.com/couple-retires-on-cruise-ship-instead-of-nursing-home-ex1/",
-  "https://www.upworthy.com/man-reluctantly-lets-teens-use-his-door-camera-to-film-a-music-video-ex1/"
+  "https://www.upworthy.com/man-reluctantly-lets-teens-use-his-door-camera-to-film-a-music-video-ex1/",
+  "https://www.upworthy.com/5-year-old-spots-discrepancy-southwest-training-manual-ex1/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1338,6 +1339,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/man-reluctantly-lets-teens-use-his-door-camera-to-film-a-music-video-ex1/",
    "title": "남의 집 초인종 앞에서 노래 부른 10대들의 결말"
+  },
+  "ep125": {
+   "date": "2026-12-13 23:31",
+   "seconds": 77,
+   "theme": "사연",
+   "hook": "5살 소년이 비행 교범에서 / 어른도 못 본 걸 찾아냈습니다",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/5-year-old-spots-discrepancy-southwest-training-manual-ex1/",
+   "title": "5살 소년이 비행기 설명서에서 찾아낸 어마어마한 것"
   }
  },
  "archive": [
@@ -2411,6 +2422,15 @@
    "title": "남의 집 초인종 앞에서 노래 부른 10대들의 결말",
    "seconds": 77,
    "used": true
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261214_0831_ep125.mp4",
+   "ep": "ep125",
+   "theme": "사연",
+   "title": "5살 소년이 비행기 설명서에서 찾아낸 어마어마한 것",
+   "seconds": 77,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -3510,6 +3530,7 @@
   "2026-12-13T12:00:00+09:00",
   "2026-12-13T18:00:00+09:00",
   "2026-12-13T21:00:00+09:00",
-  "2026-12-14T12:00:00+09:00"
+  "2026-12-14T12:00:00+09:00",
+  "2026-12-14T18:00:00+09:00"
  ]
 }
