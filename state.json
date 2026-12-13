@@ -2311,7 +2311,7 @@
    "theme": "사연",
    "title": "부츠에 발이 끼어 2시간 동안 갇힌 여성을 구한 배달원",
    "seconds": 75,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -2320,7 +2320,7 @@
    "theme": "사연",
    "title": "손주를 생각하며 문신을 새긴 할아버지의 최후",
    "seconds": 75,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -2329,7 +2329,7 @@
    "theme": "사연",
    "title": "남이 사준 밥값에 훈수 뒀다 저격당한 억만장자 상속녀",
    "seconds": 85,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -2338,7 +2338,7 @@
    "theme": "사연",
    "title": "쓰레기 상자 하나 때문에 회사에서 쫓겨난 여성의 황당한 실화",
    "seconds": 79,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -2347,7 +2347,7 @@
    "theme": "사연",
    "title": "3천 미터 절벽 동굴, 거대 곰 유골 100마리의 비밀",
    "seconds": 79,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -2356,7 +2356,7 @@
    "theme": "사연",
    "title": "오븐에서 탈출한 생강빵 인형이 전 세계에서 보낸 편지들",
    "seconds": 77,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -2365,7 +2365,7 @@
    "theme": "사연",
    "title": "술 취한 흑역사 사진을 AI 합성이라고 우기려고 쓴 꾀",
    "seconds": 78,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -2374,7 +2374,7 @@
    "theme": "사연",
    "title": "생방송 중 MC 넥타이를 가위로 싹둑 잘라버린 진짜 이유",
    "seconds": 78,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -2383,7 +2383,7 @@
    "theme": "사연",
    "title": "알바비로 동생들 선물 샀다가 새엄마한테 비난받은 16살",
    "seconds": 78,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -2392,7 +2392,7 @@
    "theme": "사연",
    "title": "라디오 때문에 가족 대화가 끊겼다는 100년 전 편지의 정체",
    "seconds": 79,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -2401,7 +2401,7 @@
    "theme": "사연",
    "title": "요양원 갈 돈으로 평생 크루즈 타는 부부의 기막힌 계산법",
    "seconds": 72,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -2410,7 +2410,7 @@
    "theme": "사연",
    "title": "남의 집 초인종 앞에서 노래 부른 10대들의 결말",
    "seconds": 77,
-   "used": false
+   "used": true
   }
  ],
  "channel_dump": {
@@ -3351,6 +3351,15 @@
    "tag": "shorts-2026-12",
    "asset": "long_20261207_0025.mp4",
    "thumb_asset": "long_20261207_0025_thumb.jpg"
+  },
+  {
+   "date": "2026-12-14 06:03",
+   "title": "요양원 갈 돈으로 크루즈 평생 탄 부부? 상상초월 해외 레전드 실화 12가지 몰아보기",
+   "youtube": null,
+   "minutes": 15.7,
+   "tag": "shorts-2026-12",
+   "asset": "long_20261214_0603.mp4",
+   "thumb_asset": "long_20261214_0603_thumb.jpg"
   }
  ],
  "tg_offset": 359912132,
