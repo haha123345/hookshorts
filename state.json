@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 123,
+ "episode": 124,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -125,7 +125,8 @@
   "https://www.upworthy.com/in-1980-steve-martin-destroyed-a-tv-hosts-tie-to-show-the-difference-between-american-and-british-humor/",
   "https://www.boredpanda.com/stepmom-demands-equal-christmas-gifts-stepsiblings/",
   "https://www.upworthy.com/a-1920s-housewife-wrote-a-scathing-letter-complaining-that-radio-was-ruining-conversation/",
-  "https://www.upworthy.com/couple-retires-on-cruise-ship-instead-of-nursing-home-ex1/"
+  "https://www.upworthy.com/couple-retires-on-cruise-ship-instead-of-nursing-home-ex1/",
+  "https://www.upworthy.com/man-reluctantly-lets-teens-use-his-door-camera-to-film-a-music-video-ex1/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1327,6 +1328,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/couple-retires-on-cruise-ship-instead-of-nursing-home-ex1/",
    "title": "요양원 갈 돈으로 평생 크루즈 타는 부부의 기막힌 계산법"
+  },
+  "ep124": {
+   "date": "2026-12-13 16:00",
+   "seconds": 77,
+   "theme": "사연",
+   "hook": "초인종을 빌려줬더니 / 6000만 명이 열광한 이유",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/man-reluctantly-lets-teens-use-his-door-camera-to-film-a-music-video-ex1/",
+   "title": "남의 집 초인종 앞에서 노래 부른 10대들의 결말"
   }
  },
  "archive": [
@@ -2390,6 +2401,15 @@
    "theme": "사연",
    "title": "요양원 갈 돈으로 평생 크루즈 타는 부부의 기막힌 계산법",
    "seconds": 72,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261214_0100_ep124.mp4",
+   "ep": "ep124",
+   "theme": "사연",
+   "title": "남의 집 초인종 앞에서 노래 부른 10대들의 결말",
+   "seconds": 77,
    "used": false
   }
  ],
@@ -3478,11 +3498,9 @@
   "avoid": []
  },
  "publish_slots": [
-  "2026-12-12T12:00:00+09:00",
-  "2026-12-12T18:00:00+09:00",
-  "2026-12-12T21:00:00+09:00",
   "2026-12-13T12:00:00+09:00",
   "2026-12-13T18:00:00+09:00",
-  "2026-12-13T21:00:00+09:00"
+  "2026-12-13T21:00:00+09:00",
+  "2026-12-14T12:00:00+09:00"
  ]
 }
