@@ -33,7 +33,7 @@ CLIP_DIR = INPUT_DIR / "clips"
 OUTPUT_DIR = BASE / "output"
 STATE_PATH = BASE / "state.json"
 CONFIG_PATH = BASE / "config.json"
-VERSION = "v25.5 (텔레그램 연결 끊김 재시도·알림 실패로 영상 잃지 않게·매번 실패하던 OddityCentral 피드 제거)"
+VERSION = "v25.6 (대본 끝 댓글 질문을 사연별로·반복 재생 자연스럽게, 주간 분석이 가상 막장 사연 후킹을 추천하지 않게)"
 
 
 # ================================================================ 설정/상태
