@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 126,
+ "episode": 127,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -128,7 +128,8 @@
   "https://www.upworthy.com/couple-retires-on-cruise-ship-instead-of-nursing-home-ex1/",
   "https://www.upworthy.com/man-reluctantly-lets-teens-use-his-door-camera-to-film-a-music-video-ex1/",
   "https://www.upworthy.com/5-year-old-spots-discrepancy-southwest-training-manual-ex1/",
-  "https://www.upworthy.com/woman-writes-her-own-funny-obituary-ex1/"
+  "https://www.upworthy.com/woman-writes-her-own-funny-obituary-ex1/",
+  "https://www.boredpanda.com/miss-grand-international-contestants-maeya-sunsun-bare-faced-challenge/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1360,6 +1361,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/woman-writes-her-own-funny-obituary-ex1/",
    "title": "장례식장에서 통곡 대신 폭소가 터진 이유"
+  },
+  "ep127": {
+   "date": "2026-12-14 17:25",
+   "seconds": 83,
+   "theme": "사연",
+   "hook": "미인대회 결선 무대에서 / 화장을 전부 지우게 한 이유",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.boredpanda.com/miss-grand-international-contestants-maeya-sunsun-bare-faced-challenge/",
+   "title": "미인대회 생방송 중 전원 화장 지우게 한 진짜 이유"
   }
  },
  "archive": [
@@ -2450,6 +2461,15 @@
    "theme": "사연",
    "title": "장례식장에서 통곡 대신 폭소가 터진 이유",
    "seconds": 75,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261215_0225_ep127.mp4",
+   "ep": "ep127",
+   "theme": "사연",
+   "title": "미인대회 생방송 중 전원 화장 지우게 한 진짜 이유",
+   "seconds": 83,
    "used": false
   }
  ],
@@ -3564,11 +3584,9 @@
   ]
  },
  "publish_slots": [
-  "2026-12-13T12:00:00+09:00",
-  "2026-12-13T18:00:00+09:00",
-  "2026-12-13T21:00:00+09:00",
   "2026-12-14T12:00:00+09:00",
   "2026-12-14T18:00:00+09:00",
-  "2026-12-14T21:00:00+09:00"
+  "2026-12-14T21:00:00+09:00",
+  "2026-12-15T12:00:00+09:00"
  ]
 }
