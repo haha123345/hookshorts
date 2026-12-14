@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 125,
+ "episode": 126,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -127,7 +127,8 @@
   "https://www.upworthy.com/a-1920s-housewife-wrote-a-scathing-letter-complaining-that-radio-was-ruining-conversation/",
   "https://www.upworthy.com/couple-retires-on-cruise-ship-instead-of-nursing-home-ex1/",
   "https://www.upworthy.com/man-reluctantly-lets-teens-use-his-door-camera-to-film-a-music-video-ex1/",
-  "https://www.upworthy.com/5-year-old-spots-discrepancy-southwest-training-manual-ex1/"
+  "https://www.upworthy.com/5-year-old-spots-discrepancy-southwest-training-manual-ex1/",
+  "https://www.upworthy.com/woman-writes-her-own-funny-obituary-ex1/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1349,6 +1350,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/5-year-old-spots-discrepancy-southwest-training-manual-ex1/",
    "title": "5살 소년이 비행기 설명서에서 찾아낸 어마어마한 것"
+  },
+  "ep126": {
+   "date": "2026-12-14 02:32",
+   "seconds": 75,
+   "theme": "사연",
+   "hook": "장례식장 가족들이 / 통곡 대신 폭소한 이유",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/woman-writes-her-own-funny-obituary-ex1/",
+   "title": "장례식장에서 통곡 대신 폭소가 터진 이유"
   }
  },
  "archive": [
@@ -2430,6 +2441,15 @@
    "theme": "사연",
    "title": "5살 소년이 비행기 설명서에서 찾아낸 어마어마한 것",
    "seconds": 77,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261214_1132_ep126.mp4",
+   "ep": "ep126",
+   "theme": "사연",
+   "title": "장례식장에서 통곡 대신 폭소가 터진 이유",
+   "seconds": 75,
    "used": false
   }
  ],
@@ -3531,6 +3551,7 @@
   "2026-12-13T18:00:00+09:00",
   "2026-12-13T21:00:00+09:00",
   "2026-12-14T12:00:00+09:00",
-  "2026-12-14T18:00:00+09:00"
+  "2026-12-14T18:00:00+09:00",
+  "2026-12-14T21:00:00+09:00"
  ]
 }
