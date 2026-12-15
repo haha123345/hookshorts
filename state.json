@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 128,
+ "episode": 129,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -130,7 +130,8 @@
   "https://www.upworthy.com/5-year-old-spots-discrepancy-southwest-training-manual-ex1/",
   "https://www.upworthy.com/woman-writes-her-own-funny-obituary-ex1/",
   "https://www.boredpanda.com/miss-grand-international-contestants-maeya-sunsun-bare-faced-challenge/",
-  "https://www.upworthy.com/pn-millionaire-swapped-lives-struggling-family/"
+  "https://www.upworthy.com/pn-millionaire-swapped-lives-struggling-family/",
+  "https://www.boredpanda.com/law-enforcers-craziest-true-stories/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1382,6 +1383,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/pn-millionaire-swapped-lives-struggling-family/",
    "title": "가난한 아빠와 집을 바꾼 백만장자가 눈물 흘린 이유"
+  },
+  "ep129": {
+   "date": "2026-12-15 08:42",
+   "seconds": 88,
+   "theme": "사연",
+   "hook": "맥주 60캔 싣고 가던 남자가 / 음주 단속에 댄 기막힌 핑계",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.boredpanda.com/law-enforcers-craziest-true-stories/",
+   "title": "맥주 60캔 싣고 지그재그 운전한 남자의 반전"
   }
  },
  "archive": [
@@ -2490,6 +2501,15 @@
    "theme": "사연",
    "title": "가난한 아빠와 집을 바꾼 백만장자가 눈물 흘린 이유",
    "seconds": 82,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261215_1742_ep129.mp4",
+   "ep": "ep129",
+   "theme": "사연",
+   "title": "맥주 60캔 싣고 지그재그 운전한 남자의 반전",
+   "seconds": 88,
    "used": false
   }
  ],
@@ -3607,6 +3627,7 @@
   "2026-12-14T18:00:00+09:00",
   "2026-12-14T21:00:00+09:00",
   "2026-12-15T12:00:00+09:00",
-  "2026-12-15T18:00:00+09:00"
+  "2026-12-15T18:00:00+09:00",
+  "2026-12-15T21:00:00+09:00"
  ]
 }
