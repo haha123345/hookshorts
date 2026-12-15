@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 127,
+ "episode": 128,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -129,7 +129,8 @@
   "https://www.upworthy.com/man-reluctantly-lets-teens-use-his-door-camera-to-film-a-music-video-ex1/",
   "https://www.upworthy.com/5-year-old-spots-discrepancy-southwest-training-manual-ex1/",
   "https://www.upworthy.com/woman-writes-her-own-funny-obituary-ex1/",
-  "https://www.boredpanda.com/miss-grand-international-contestants-maeya-sunsun-bare-faced-challenge/"
+  "https://www.boredpanda.com/miss-grand-international-contestants-maeya-sunsun-bare-faced-challenge/",
+  "https://www.upworthy.com/pn-millionaire-swapped-lives-struggling-family/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1371,6 +1372,16 @@
    "channels": [],
    "story": "https://www.boredpanda.com/miss-grand-international-contestants-maeya-sunsun-bare-faced-challenge/",
    "title": "미인대회 생방송 중 전원 화장 지우게 한 진짜 이유"
+  },
+  "ep128": {
+   "date": "2026-12-15 04:32",
+   "seconds": 82,
+   "theme": "사연",
+   "hook": "가난한 아빠와 집을 바꾼 / 백만장자가 오열한 이유",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/pn-millionaire-swapped-lives-struggling-family/",
+   "title": "가난한 아빠와 집을 바꾼 백만장자가 눈물 흘린 이유"
   }
  },
  "archive": [
@@ -2470,6 +2481,15 @@
    "theme": "사연",
    "title": "미인대회 생방송 중 전원 화장 지우게 한 진짜 이유",
    "seconds": 83,
+   "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261215_1332_ep128.mp4",
+   "ep": "ep128",
+   "theme": "사연",
+   "title": "가난한 아빠와 집을 바꾼 백만장자가 눈물 흘린 이유",
+   "seconds": 82,
    "used": false
   }
  ],
@@ -3584,9 +3604,9 @@
   ]
  },
  "publish_slots": [
-  "2026-12-14T12:00:00+09:00",
   "2026-12-14T18:00:00+09:00",
   "2026-12-14T21:00:00+09:00",
-  "2026-12-15T12:00:00+09:00"
+  "2026-12-15T12:00:00+09:00",
+  "2026-12-15T18:00:00+09:00"
  ]
 }
