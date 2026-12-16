@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 133,
+ "episode": 134,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -135,7 +135,8 @@
   "https://www.boredpanda.com/starbucks-customer-pay-forward-viral/",
   "https://www.boredpanda.com/georgia-couple-gofundme-disney-world-trip-sparks-backlash/",
   "https://www.upworthy.com/moms-teen-confused-by-paper-with-200-dollars-written-on-it-ex1/",
-  "https://www.goodnewsnetwork.org/determined-volunteer-rescues-lost-toddler-in-the-desert-she-may-not-be-our-child-but-she-could-be/"
+  "https://www.goodnewsnetwork.org/determined-volunteer-rescues-lost-toddler-in-the-desert-she-may-not-be-our-child-but-she-could-be/",
+  "https://www.goodnewsnetwork.org/archeologists-follow-old-looters-tunnels-to-a-pair-of-unopened-mayan-tombs-and-a-big-discovery/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1437,6 +1438,16 @@
    "channels": [],
    "story": "https://www.goodnewsnetwork.org/determined-volunteer-rescues-lost-toddler-in-the-desert-she-may-not-be-our-child-but-she-could-be/",
    "title": "한밤중 차가운 사막에서 2살 아이를 찾아낸 할아버지의 사연"
+  },
+  "ep134": {
+   "date": "2026-12-16 18:49",
+   "seconds": 73,
+   "theme": "사연",
+   "hook": "도굴꾼 굴을 따라 발견한 / 마야 무덤 속 100구의 유골",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.goodnewsnetwork.org/archeologists-follow-old-looters-tunnels-to-a-pair-of-unopened-mayan-tombs-and-a-big-discovery/",
+   "title": "마야 피라미드 밑에서 발견된 100구의 유골"
   }
  },
  "archive": [
@@ -2591,6 +2602,15 @@
    "title": "한밤중 차가운 사막에서 2살 아이를 찾아낸 할아버지의 사연",
    "seconds": 67,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261217_0350_ep134.mp4",
+   "ep": "ep134",
+   "theme": "사연",
+   "title": "마야 피라미드 밑에서 발견된 100구의 유골",
+   "seconds": 73,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -3707,6 +3727,7 @@
   "2026-12-16T12:00:00+09:00",
   "2026-12-16T18:00:00+09:00",
   "2026-12-16T21:00:00+09:00",
-  "2026-12-17T12:00:00+09:00"
+  "2026-12-17T12:00:00+09:00",
+  "2026-12-17T18:00:00+09:00"
  ]
 }
