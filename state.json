@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 132,
+ "episode": 133,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -134,7 +134,8 @@
   "https://www.boredpanda.com/law-enforcers-craziest-true-stories/",
   "https://www.boredpanda.com/starbucks-customer-pay-forward-viral/",
   "https://www.boredpanda.com/georgia-couple-gofundme-disney-world-trip-sparks-backlash/",
-  "https://www.upworthy.com/moms-teen-confused-by-paper-with-200-dollars-written-on-it-ex1/"
+  "https://www.upworthy.com/moms-teen-confused-by-paper-with-200-dollars-written-on-it-ex1/",
+  "https://www.goodnewsnetwork.org/determined-volunteer-rescues-lost-toddler-in-the-desert-she-may-not-be-our-child-but-she-could-be/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1426,6 +1427,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/moms-teen-confused-by-paper-with-200-dollars-written-on-it-ex1/",
    "title": "수표를 처음 본 십대 청소년의 반응"
+  },
+  "ep133": {
+   "date": "2026-12-16 13:37",
+   "seconds": 67,
+   "theme": "사연",
+   "hook": "한밤중 차가운 사막으로 사라진 / 2살 아이를 찾은 할아버지",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.goodnewsnetwork.org/determined-volunteer-rescues-lost-toddler-in-the-desert-she-may-not-be-our-child-but-she-could-be/",
+   "title": "한밤중 차가운 사막에서 2살 아이를 찾아낸 할아버지의 사연"
   }
  },
  "archive": [
@@ -2571,6 +2582,15 @@
    "title": "수표를 처음 본 십대 청소년의 반응",
    "seconds": 73,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261216_2237_ep133.mp4",
+   "ep": "ep133",
+   "theme": "사연",
+   "title": "한밤중 차가운 사막에서 2살 아이를 찾아낸 할아버지의 사연",
+   "seconds": 67,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -3684,10 +3704,9 @@
   ]
  },
  "publish_slots": [
-  "2026-12-15T18:00:00+09:00",
-  "2026-12-15T21:00:00+09:00",
   "2026-12-16T12:00:00+09:00",
   "2026-12-16T18:00:00+09:00",
-  "2026-12-16T21:00:00+09:00"
+  "2026-12-16T21:00:00+09:00",
+  "2026-12-17T12:00:00+09:00"
  ]
 }
