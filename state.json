@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 130,
+ "episode": 131,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -132,7 +132,8 @@
   "https://www.boredpanda.com/miss-grand-international-contestants-maeya-sunsun-bare-faced-challenge/",
   "https://www.upworthy.com/pn-millionaire-swapped-lives-struggling-family/",
   "https://www.boredpanda.com/law-enforcers-craziest-true-stories/",
-  "https://www.boredpanda.com/starbucks-customer-pay-forward-viral/"
+  "https://www.boredpanda.com/starbucks-customer-pay-forward-viral/",
+  "https://www.boredpanda.com/georgia-couple-gofundme-disney-world-trip-sparks-backlash/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1404,6 +1405,16 @@
    "channels": [],
    "story": "https://www.boredpanda.com/starbucks-customer-pay-forward-viral/",
    "title": "스타벅스 23번째 릴레이 결제를 끊어버린 남성"
+  },
+  "ep131": {
+   "date": "2026-12-16 03:38",
+   "seconds": 74,
+   "theme": "사연",
+   "hook": "\"우리 놀러 가게 돈 내놔\" / 라던 디즈니 부부의 최후",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.boredpanda.com/georgia-couple-gofundme-disney-world-trip-sparks-backlash/",
+   "title": "디즈니 여행비 구걸하다 빚 7억 들통난 부부"
   }
  },
  "archive": [
@@ -2531,6 +2542,15 @@
    "title": "스타벅스 23번째 릴레이 결제를 끊어버린 남성",
    "seconds": 76,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261216_1238_ep131.mp4",
+   "ep": "ep131",
+   "theme": "사연",
+   "title": "디즈니 여행비 구걸하다 빚 7억 들통난 부부",
+   "seconds": 74,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -3644,9 +3664,9 @@
   ]
  },
  "publish_slots": [
-  "2026-12-15T12:00:00+09:00",
   "2026-12-15T18:00:00+09:00",
   "2026-12-15T21:00:00+09:00",
-  "2026-12-16T12:00:00+09:00"
+  "2026-12-16T12:00:00+09:00",
+  "2026-12-16T18:00:00+09:00"
  ]
 }
