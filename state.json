@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 131,
+ "episode": 132,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -133,7 +133,8 @@
   "https://www.upworthy.com/pn-millionaire-swapped-lives-struggling-family/",
   "https://www.boredpanda.com/law-enforcers-craziest-true-stories/",
   "https://www.boredpanda.com/starbucks-customer-pay-forward-viral/",
-  "https://www.boredpanda.com/georgia-couple-gofundme-disney-world-trip-sparks-backlash/"
+  "https://www.boredpanda.com/georgia-couple-gofundme-disney-world-trip-sparks-backlash/",
+  "https://www.upworthy.com/moms-teen-confused-by-paper-with-200-dollars-written-on-it-ex1/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1415,6 +1416,16 @@
    "channels": [],
    "story": "https://www.boredpanda.com/georgia-couple-gofundme-disney-world-trip-sparks-backlash/",
    "title": "디즈니 여행비 구걸하다 빚 7억 들통난 부부"
+  },
+  "ep132": {
+   "date": "2026-12-16 05:09",
+   "seconds": 73,
+   "theme": "사연",
+   "hook": "미국의 한 십대 청소년이 / 종이 한 장을 보고 혼란에 빠졌습니다",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/moms-teen-confused-by-paper-with-200-dollars-written-on-it-ex1/",
+   "title": "수표를 처음 본 십대 청소년의 반응"
   }
  },
  "archive": [
@@ -2551,6 +2562,15 @@
    "title": "디즈니 여행비 구걸하다 빚 7억 들통난 부부",
    "seconds": 74,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261216_1409_ep132.mp4",
+   "ep": "ep132",
+   "theme": "사연",
+   "title": "수표를 처음 본 십대 청소년의 반응",
+   "seconds": 73,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -3667,6 +3687,7 @@
   "2026-12-15T18:00:00+09:00",
   "2026-12-15T21:00:00+09:00",
   "2026-12-16T12:00:00+09:00",
-  "2026-12-16T18:00:00+09:00"
+  "2026-12-16T18:00:00+09:00",
+  "2026-12-16T21:00:00+09:00"
  ]
 }
