@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 134,
+ "episode": 135,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -136,7 +136,8 @@
   "https://www.boredpanda.com/georgia-couple-gofundme-disney-world-trip-sparks-backlash/",
   "https://www.upworthy.com/moms-teen-confused-by-paper-with-200-dollars-written-on-it-ex1/",
   "https://www.goodnewsnetwork.org/determined-volunteer-rescues-lost-toddler-in-the-desert-she-may-not-be-our-child-but-she-could-be/",
-  "https://www.goodnewsnetwork.org/archeologists-follow-old-looters-tunnels-to-a-pair-of-unopened-mayan-tombs-and-a-big-discovery/"
+  "https://www.goodnewsnetwork.org/archeologists-follow-old-looters-tunnels-to-a-pair-of-unopened-mayan-tombs-and-a-big-discovery/",
+  "https://www.upworthy.com/pn-bride-350-wedding-fee-venmo-request/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1448,6 +1449,16 @@
    "channels": [],
    "story": "https://www.goodnewsnetwork.org/archeologists-follow-old-looters-tunnels-to-a-pair-of-unopened-mayan-tombs-and-a-big-discovery/",
    "title": "마야 피라미드 밑에서 발견된 100구의 유골"
+  },
+  "ep135": {
+   "date": "2026-12-16 20:24",
+   "seconds": 91,
+   "theme": "사연",
+   "hook": "베프 결혼식 초대받았는데 / 갑자기 350달러를 입금하라네요",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/pn-bride-350-wedding-fee-venmo-request/",
+   "title": "베프 결혼식 초대장에 찍힌 350달러 청구서의 정체"
   }
  },
  "archive": [
@@ -2611,6 +2622,15 @@
    "title": "마야 피라미드 밑에서 발견된 100구의 유골",
    "seconds": 73,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261217_0524_ep135.mp4",
+   "ep": "ep135",
+   "theme": "사연",
+   "title": "베프 결혼식 초대장에 찍힌 350달러 청구서의 정체",
+   "seconds": 91,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -3728,6 +3748,7 @@
   "2026-12-16T18:00:00+09:00",
   "2026-12-16T21:00:00+09:00",
   "2026-12-17T12:00:00+09:00",
-  "2026-12-17T18:00:00+09:00"
+  "2026-12-17T18:00:00+09:00",
+  "2026-12-17T21:00:00+09:00"
  ]
 }
