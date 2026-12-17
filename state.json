@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 136,
+ "episode": 137,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -138,7 +138,8 @@
   "https://www.goodnewsnetwork.org/determined-volunteer-rescues-lost-toddler-in-the-desert-she-may-not-be-our-child-but-she-could-be/",
   "https://www.goodnewsnetwork.org/archeologists-follow-old-looters-tunnels-to-a-pair-of-unopened-mayan-tombs-and-a-big-discovery/",
   "https://www.upworthy.com/pn-bride-350-wedding-fee-venmo-request/",
-  "https://www.upworthy.com/ikea-turned-its-london-store-into-a-26-2-mile-race-course-the-finish-line-was-wonderfully-on-brand/"
+  "https://www.upworthy.com/ikea-turned-its-london-store-into-a-26-2-mile-race-course-the-finish-line-was-wonderfully-on-brand/",
+  "https://www.boredpanda.com/frog-hitchhikes-houseplant-rescued-adri-rachelle/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1470,6 +1471,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/ikea-turned-its-london-store-into-a-26-2-mile-race-course-the-finish-line-was-wonderfully-on-brand/",
    "title": "런던 이케아 매장에서 마라톤 대회가 열린 사연"
+  },
+  "ep137": {
+   "date": "2026-12-17 15:01",
+   "seconds": 78,
+   "theme": "사연",
+   "hook": "화분 하나 샀을 뿐인데 / 잎사귀 뒤에 숨은 생명체",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.boredpanda.com/frog-hitchhikes-houseplant-rescued-adri-rachelle/",
+   "title": "화분 샀더니 딸려온 뜻밖의 생명체"
   }
  },
  "archive": [
@@ -2651,6 +2662,15 @@
    "title": "런던 이케아 매장에서 마라톤 대회가 열린 사연",
    "seconds": 70,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261218_0001_ep137.mp4",
+   "ep": "ep137",
+   "theme": "사연",
+   "title": "화분 샀더니 딸려온 뜻밖의 생명체",
+   "seconds": 78,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -3764,11 +3784,10 @@
   ]
  },
  "publish_slots": [
-  "2026-12-16T18:00:00+09:00",
-  "2026-12-16T21:00:00+09:00",
   "2026-12-17T12:00:00+09:00",
   "2026-12-17T18:00:00+09:00",
   "2026-12-17T21:00:00+09:00",
-  "2026-12-18T12:00:00+09:00"
+  "2026-12-18T12:00:00+09:00",
+  "2026-12-18T18:00:00+09:00"
  ]
 }
