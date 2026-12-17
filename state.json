@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 137,
+ "episode": 138,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -139,7 +139,8 @@
   "https://www.goodnewsnetwork.org/archeologists-follow-old-looters-tunnels-to-a-pair-of-unopened-mayan-tombs-and-a-big-discovery/",
   "https://www.upworthy.com/pn-bride-350-wedding-fee-venmo-request/",
   "https://www.upworthy.com/ikea-turned-its-london-store-into-a-26-2-mile-race-course-the-finish-line-was-wonderfully-on-brand/",
-  "https://www.boredpanda.com/frog-hitchhikes-houseplant-rescued-adri-rachelle/"
+  "https://www.boredpanda.com/frog-hitchhikes-houseplant-rescued-adri-rachelle/",
+  "https://www.upworthy.com/they-pay-to-spend-a-week-in-a-lighthouse-the-stay-comes-with-a-chore-list/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1481,6 +1482,16 @@
    "channels": [],
    "story": "https://www.boredpanda.com/frog-hitchhikes-houseplant-rescued-adri-rachelle/",
    "title": "화분 샀더니 딸려온 뜻밖의 생명체"
+  },
+  "ep138": {
+   "date": "2026-12-17 17:20",
+   "seconds": 80,
+   "theme": "사연",
+   "hook": "내 돈 내고 일주일간 / 노동을 바치는 수상한 휴가",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/they-pay-to-spend-a-week-in-a-lighthouse-the-stay-comes-with-a-chore-list/",
+   "title": "내 돈 내고 등대 청소하러 가는 수상한 휴가"
   }
  },
  "archive": [
@@ -2671,6 +2682,15 @@
    "title": "화분 샀더니 딸려온 뜻밖의 생명체",
    "seconds": 78,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261218_0220_ep138.mp4",
+   "ep": "ep138",
+   "theme": "사연",
+   "title": "내 돈 내고 등대 청소하러 가는 수상한 휴가",
+   "seconds": 80,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -3788,6 +3808,7 @@
   "2026-12-17T18:00:00+09:00",
   "2026-12-17T21:00:00+09:00",
   "2026-12-18T12:00:00+09:00",
-  "2026-12-18T18:00:00+09:00"
+  "2026-12-18T18:00:00+09:00",
+  "2026-12-18T21:00:00+09:00"
  ]
 }
