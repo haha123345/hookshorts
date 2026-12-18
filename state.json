@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 139,
+ "episode": 140,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -141,7 +141,8 @@
   "https://www.upworthy.com/ikea-turned-its-london-store-into-a-26-2-mile-race-course-the-finish-line-was-wonderfully-on-brand/",
   "https://www.boredpanda.com/frog-hitchhikes-houseplant-rescued-adri-rachelle/",
   "https://www.upworthy.com/they-pay-to-spend-a-week-in-a-lighthouse-the-stay-comes-with-a-chore-list/",
-  "https://www.upworthy.com/teacher-gives-students-perfect-grades-for-cheating-ex1/"
+  "https://www.upworthy.com/teacher-gives-students-perfect-grades-for-cheating-ex1/",
+  "https://www.upworthy.com/the-turtles-wrote-a-strange-and-stupid-song-as-a-middle-finger-to-their-record-label-it-was-a-hit/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1503,6 +1504,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/teacher-gives-students-perfect-grades-for-cheating-ex1/",
    "title": "과제 베낀 학생들에게 교수가 내린 충격적인 만점 처분"
+  },
+  "ep140": {
+   "date": "2026-12-18 14:53",
+   "seconds": 73,
+   "theme": "사연",
+   "hook": "소속사를 골탕 먹이려 쓴 / 엽기곡이 대박났습니다",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/the-turtles-wrote-a-strange-and-stupid-song-as-a-middle-finger-to-their-record-label-it-was-a-hit/",
+   "title": "소속사 골탕 먹이려다 빌보드 6위 찍은 노래"
   }
  },
  "archive": [
@@ -2711,6 +2722,15 @@
    "title": "과제 베낀 학생들에게 교수가 내린 충격적인 만점 처분",
    "seconds": 78,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261218_2354_ep140.mp4",
+   "ep": "ep140",
+   "theme": "사연",
+   "title": "소속사 골탕 먹이려다 빌보드 6위 찍은 노래",
+   "seconds": 73,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -3824,11 +3844,10 @@
   ]
  },
  "publish_slots": [
-  "2026-12-17T18:00:00+09:00",
-  "2026-12-17T21:00:00+09:00",
   "2026-12-18T12:00:00+09:00",
   "2026-12-18T18:00:00+09:00",
   "2026-12-18T21:00:00+09:00",
-  "2026-12-19T12:00:00+09:00"
+  "2026-12-19T12:00:00+09:00",
+  "2026-12-19T18:00:00+09:00"
  ]
 }
