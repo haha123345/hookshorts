@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 140,
+ "episode": 141,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -142,7 +142,8 @@
   "https://www.boredpanda.com/frog-hitchhikes-houseplant-rescued-adri-rachelle/",
   "https://www.upworthy.com/they-pay-to-spend-a-week-in-a-lighthouse-the-stay-comes-with-a-chore-list/",
   "https://www.upworthy.com/teacher-gives-students-perfect-grades-for-cheating-ex1/",
-  "https://www.upworthy.com/the-turtles-wrote-a-strange-and-stupid-song-as-a-middle-finger-to-their-record-label-it-was-a-hit/"
+  "https://www.upworthy.com/the-turtles-wrote-a-strange-and-stupid-song-as-a-middle-finger-to-their-record-label-it-was-a-hit/",
+  "https://www.goodnewsnetwork.org/mother-dingo-flags-down-motorist-to-help-rescue-her-pup-buried-alive/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1514,6 +1515,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/the-turtles-wrote-a-strange-and-stupid-song-as-a-middle-finger-to-their-record-label-it-was-a-hit/",
    "title": "소속사 골탕 먹이려다 빌보드 6위 찍은 노래"
+  },
+  "ep141": {
+   "date": "2026-12-18 16:56",
+   "seconds": 85,
+   "theme": "사연",
+   "hook": "호주 사막을 달리던 남자가 / 딩고의 구조 요청을 받았다",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.goodnewsnetwork.org/mother-dingo-flags-down-motorist-to-help-rescue-her-pup-buried-alive/",
+   "title": "사람에게 도움을 요청해 새끼를 살린 야생 딩고의 지능"
   }
  },
  "archive": [
@@ -2731,6 +2742,15 @@
    "title": "소속사 골탕 먹이려다 빌보드 6위 찍은 노래",
    "seconds": 73,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261219_0156_ep141.mp4",
+   "ep": "ep141",
+   "theme": "사연",
+   "title": "사람에게 도움을 요청해 새끼를 살린 야생 딩고의 지능",
+   "seconds": 85,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -3848,6 +3868,7 @@
   "2026-12-18T18:00:00+09:00",
   "2026-12-18T21:00:00+09:00",
   "2026-12-19T12:00:00+09:00",
-  "2026-12-19T18:00:00+09:00"
+  "2026-12-19T18:00:00+09:00",
+  "2026-12-19T21:00:00+09:00"
  ]
 }
