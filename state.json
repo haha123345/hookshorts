@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 138,
+ "episode": 139,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -140,7 +140,8 @@
   "https://www.upworthy.com/pn-bride-350-wedding-fee-venmo-request/",
   "https://www.upworthy.com/ikea-turned-its-london-store-into-a-26-2-mile-race-course-the-finish-line-was-wonderfully-on-brand/",
   "https://www.boredpanda.com/frog-hitchhikes-houseplant-rescued-adri-rachelle/",
-  "https://www.upworthy.com/they-pay-to-spend-a-week-in-a-lighthouse-the-stay-comes-with-a-chore-list/"
+  "https://www.upworthy.com/they-pay-to-spend-a-week-in-a-lighthouse-the-stay-comes-with-a-chore-list/",
+  "https://www.upworthy.com/teacher-gives-students-perfect-grades-for-cheating-ex1/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1492,6 +1493,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/they-pay-to-spend-a-week-in-a-lighthouse-the-stay-comes-with-a-chore-list/",
    "title": "내 돈 내고 등대 청소하러 가는 수상한 휴가"
+  },
+  "ep139": {
+   "date": "2026-12-18 08:07",
+   "seconds": 78,
+   "theme": "사연",
+   "hook": "제자들이 전부 과제를 베꼈는데 / 교수가 내린 기괴한 처분",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/teacher-gives-students-perfect-grades-for-cheating-ex1/",
+   "title": "과제 베낀 학생들에게 교수가 내린 충격적인 만점 처분"
   }
  },
  "archive": [
@@ -2691,6 +2702,15 @@
    "title": "내 돈 내고 등대 청소하러 가는 수상한 휴가",
    "seconds": 80,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261218_1708_ep139.mp4",
+   "ep": "ep139",
+   "theme": "사연",
+   "title": "과제 베낀 학생들에게 교수가 내린 충격적인 만점 처분",
+   "seconds": 78,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -3804,11 +3824,11 @@
   ]
  },
  "publish_slots": [
-  "2026-12-17T12:00:00+09:00",
   "2026-12-17T18:00:00+09:00",
   "2026-12-17T21:00:00+09:00",
   "2026-12-18T12:00:00+09:00",
   "2026-12-18T18:00:00+09:00",
-  "2026-12-18T21:00:00+09:00"
+  "2026-12-18T21:00:00+09:00",
+  "2026-12-19T12:00:00+09:00"
  ]
 }
