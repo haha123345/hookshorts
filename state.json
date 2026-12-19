@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 143,
+ "episode": 144,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -145,7 +145,8 @@
   "https://www.upworthy.com/the-turtles-wrote-a-strange-and-stupid-song-as-a-middle-finger-to-their-record-label-it-was-a-hit/",
   "https://www.goodnewsnetwork.org/mother-dingo-flags-down-motorist-to-help-rescue-her-pup-buried-alive/",
   "https://www.upworthy.com/man-finds-squatters-in-his-new-home-moves-in-with-them-ex1/",
-  "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/"
+  "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
+  "https://www.goodnewsnetwork.org/one-of-gta6s-biggest-fans-is-82-and-she-lives-in-a-french-retirement-home/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1547,6 +1548,16 @@
    "channels": [],
    "story": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
    "title": "폭발 1초 전 터널에서 15대의 차를 뒤진 이유"
+  },
+  "ep144": {
+   "date": "2026-12-19 15:59",
+   "seconds": 89,
+   "theme": "사연",
+   "hook": "남편을 잃고 실의에 빠진 / 82세 할머니의 반전 취미",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.goodnewsnetwork.org/one-of-gta6s-biggest-fans-is-82-and-she-lives-in-a-french-retirement-home/",
+   "title": "남편 잃은 82세 할머니가 GTA6에 빠진 이유"
   }
  },
  "archive": [
@@ -2791,6 +2802,15 @@
    "title": "폭발 1초 전 터널에서 15대의 차를 뒤진 이유",
    "seconds": 78,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261220_0059_ep144.mp4",
+   "ep": "ep144",
+   "theme": "사연",
+   "title": "남편 잃은 82세 할머니가 GTA6에 빠진 이유",
+   "seconds": 89,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -3908,6 +3928,7 @@
   "2026-12-19T18:00:00+09:00",
   "2026-12-19T21:00:00+09:00",
   "2026-12-20T12:00:00+09:00",
-  "2026-12-20T18:00:00+09:00"
+  "2026-12-20T18:00:00+09:00",
+  "2026-12-20T21:00:00+09:00"
  ]
 }
