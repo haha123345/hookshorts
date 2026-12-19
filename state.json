@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 142,
+ "episode": 143,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -144,7 +144,8 @@
   "https://www.upworthy.com/teacher-gives-students-perfect-grades-for-cheating-ex1/",
   "https://www.upworthy.com/the-turtles-wrote-a-strange-and-stupid-song-as-a-middle-finger-to-their-record-label-it-was-a-hit/",
   "https://www.goodnewsnetwork.org/mother-dingo-flags-down-motorist-to-help-rescue-her-pup-buried-alive/",
-  "https://www.upworthy.com/man-finds-squatters-in-his-new-home-moves-in-with-them-ex1/"
+  "https://www.upworthy.com/man-finds-squatters-in-his-new-home-moves-in-with-them-ex1/",
+  "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1536,6 +1537,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/man-finds-squatters-in-his-new-home-moves-in-with-them-ex1/",
    "title": "내 집에 살던 불청객과 한 방 쓴 집주인"
+  },
+  "ep143": {
+   "date": "2026-12-19 13:59",
+   "seconds": 78,
+   "theme": "사연",
+   "hook": "불길 치솟기 직전 터널에서 / 15대의 차를 뒤진 이유",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
+   "title": "폭발 1초 전 터널에서 15대의 차를 뒤진 이유"
   }
  },
  "archive": [
@@ -2771,6 +2782,15 @@
    "title": "내 집에 살던 불청객과 한 방 쓴 집주인",
    "seconds": 74,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261219_2259_ep143.mp4",
+   "ep": "ep143",
+   "theme": "사연",
+   "title": "폭발 1초 전 터널에서 15대의 차를 뒤진 이유",
+   "seconds": 78,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -3884,11 +3904,10 @@
   ]
  },
  "publish_slots": [
-  "2026-12-18T18:00:00+09:00",
-  "2026-12-18T21:00:00+09:00",
   "2026-12-19T12:00:00+09:00",
   "2026-12-19T18:00:00+09:00",
   "2026-12-19T21:00:00+09:00",
-  "2026-12-20T12:00:00+09:00"
+  "2026-12-20T12:00:00+09:00",
+  "2026-12-20T18:00:00+09:00"
  ]
 }
