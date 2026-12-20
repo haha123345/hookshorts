@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 145,
+ "episode": 146,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -147,7 +147,8 @@
   "https://www.upworthy.com/man-finds-squatters-in-his-new-home-moves-in-with-them-ex1/",
   "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
   "https://www.goodnewsnetwork.org/one-of-gta6s-biggest-fans-is-82-and-she-lives-in-a-french-retirement-home/",
-  "https://www.goodnewsnetwork.org/facebook-post-kidney-transplants-pinellas-teachers/"
+  "https://www.goodnewsnetwork.org/facebook-post-kidney-transplants-pinellas-teachers/",
+  "https://www.goodnewsnetwork.org/christmas-lights-were-this-pest-control-boss-chance-to-keep-his-team-employed-in-winter/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1569,6 +1570,16 @@
    "channels": [],
    "story": "https://www.goodnewsnetwork.org/facebook-post-kidney-transplants-pinellas-teachers/",
    "title": "페이스북 글 한 줄이 만들어낸 릴레이 신장 이식"
+  },
+  "ep146": {
+   "date": "2026-12-20 14:07",
+   "seconds": 81,
+   "theme": "사연",
+   "hook": "뉴저지의 해충 방제 업체 사장이 / 겨울철에 크리스마스 조명을 단 이유",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.goodnewsnetwork.org/christmas-lights-were-this-pest-control-boss-chance-to-keep-his-team-employed-in-winter/",
+   "title": "해충 방제 업체 사장이 겨울에 크리스마스 조명을 단 이유"
   }
  },
  "archive": [
@@ -2831,6 +2842,15 @@
    "title": "페이스북 글 한 줄이 만들어낸 릴레이 신장 이식",
    "seconds": 79,
    "used": true
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261220_2307_ep146.mp4",
+   "ep": "ep146",
+   "theme": "사연",
+   "title": "해충 방제 업체 사장이 겨울에 크리스마스 조명을 단 이유",
+   "seconds": 81,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -3953,11 +3973,10 @@
   ]
  },
  "publish_slots": [
-  "2026-12-19T18:00:00+09:00",
-  "2026-12-19T21:00:00+09:00",
   "2026-12-20T12:00:00+09:00",
   "2026-12-20T18:00:00+09:00",
   "2026-12-20T21:00:00+09:00",
-  "2026-12-21T12:00:00+09:00"
+  "2026-12-21T12:00:00+09:00",
+  "2026-12-21T18:00:00+09:00"
  ]
 }
