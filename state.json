@@ -2731,7 +2731,7 @@
    "theme": "사연",
    "title": "마야 피라미드 밑에서 발견된 100구의 유골",
    "seconds": 73,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -2740,7 +2740,7 @@
    "theme": "사연",
    "title": "베프 결혼식 초대장에 찍힌 350달러 청구서의 정체",
    "seconds": 91,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -2749,7 +2749,7 @@
    "theme": "사연",
    "title": "런던 이케아 매장에서 마라톤 대회가 열린 사연",
    "seconds": 70,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -2758,7 +2758,7 @@
    "theme": "사연",
    "title": "화분 샀더니 딸려온 뜻밖의 생명체",
    "seconds": 78,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -2767,7 +2767,7 @@
    "theme": "사연",
    "title": "내 돈 내고 등대 청소하러 가는 수상한 휴가",
    "seconds": 80,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -2776,7 +2776,7 @@
    "theme": "사연",
    "title": "과제 베낀 학생들에게 교수가 내린 충격적인 만점 처분",
    "seconds": 78,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -2785,7 +2785,7 @@
    "theme": "사연",
    "title": "소속사 골탕 먹이려다 빌보드 6위 찍은 노래",
    "seconds": 73,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -2794,7 +2794,7 @@
    "theme": "사연",
    "title": "사람에게 도움을 요청해 새끼를 살린 야생 딩고의 지능",
    "seconds": 85,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -2803,7 +2803,7 @@
    "theme": "사연",
    "title": "내 집에 살던 불청객과 한 방 쓴 집주인",
    "seconds": 74,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -2812,7 +2812,7 @@
    "theme": "사연",
    "title": "폭발 1초 전 터널에서 15대의 차를 뒤진 이유",
    "seconds": 78,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -2821,7 +2821,7 @@
    "theme": "사연",
    "title": "남편 잃은 82세 할머니가 GTA6에 빠진 이유",
    "seconds": 89,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -2830,7 +2830,7 @@
    "theme": "사연",
    "title": "페이스북 글 한 줄이 만들어낸 릴레이 신장 이식",
    "seconds": 79,
-   "used": false
+   "used": true
   }
  ],
  "channel_dump": {
@@ -3780,6 +3780,15 @@
    "tag": "shorts-2026-12",
    "asset": "long_20261214_0603.mp4",
    "thumb_asset": "long_20261214_0603_thumb.jpg"
+  },
+  {
+   "date": "2026-12-20 20:49",
+   "title": "소속사 골탕 먹이려다 빌보드 6위? 영화보다 더 영화 같은 해외 레전드 실화 몰아보기",
+   "youtube": null,
+   "minutes": 15.9,
+   "tag": "shorts-2026-12",
+   "asset": "long_20261220_2049.mp4",
+   "thumb_asset": "long_20261220_2049_thumb.jpg"
   }
  ],
  "tg_offset": 359912132,
