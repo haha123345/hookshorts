@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 144,
+ "episode": 145,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -146,7 +146,8 @@
   "https://www.goodnewsnetwork.org/mother-dingo-flags-down-motorist-to-help-rescue-her-pup-buried-alive/",
   "https://www.upworthy.com/man-finds-squatters-in-his-new-home-moves-in-with-them-ex1/",
   "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
-  "https://www.goodnewsnetwork.org/one-of-gta6s-biggest-fans-is-82-and-she-lives-in-a-french-retirement-home/"
+  "https://www.goodnewsnetwork.org/one-of-gta6s-biggest-fans-is-82-and-she-lives-in-a-french-retirement-home/",
+  "https://www.goodnewsnetwork.org/facebook-post-kidney-transplants-pinellas-teachers/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1558,6 +1559,16 @@
    "channels": [],
    "story": "https://www.goodnewsnetwork.org/one-of-gta6s-biggest-fans-is-82-and-she-lives-in-a-french-retirement-home/",
    "title": "남편 잃은 82세 할머니가 GTA6에 빠진 이유"
+  },
+  "ep145": {
+   "date": "2026-12-20 08:03",
+   "seconds": 79,
+   "theme": "사연",
+   "hook": "신장 투석을 앞둔 교사의 글에 / 세 도시가 연결되었습니다",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.goodnewsnetwork.org/facebook-post-kidney-transplants-pinellas-teachers/",
+   "title": "페이스북 글 한 줄이 만들어낸 릴레이 신장 이식"
   }
  },
  "archive": [
@@ -2811,6 +2822,15 @@
    "title": "남편 잃은 82세 할머니가 GTA6에 빠진 이유",
    "seconds": 89,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261220_1703_ep145.mp4",
+   "ep": "ep145",
+   "theme": "사연",
+   "title": "페이스북 글 한 줄이 만들어낸 릴레이 신장 이식",
+   "seconds": 79,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -3924,11 +3944,11 @@
   ]
  },
  "publish_slots": [
-  "2026-12-19T12:00:00+09:00",
   "2026-12-19T18:00:00+09:00",
   "2026-12-19T21:00:00+09:00",
   "2026-12-20T12:00:00+09:00",
   "2026-12-20T18:00:00+09:00",
-  "2026-12-20T21:00:00+09:00"
+  "2026-12-20T21:00:00+09:00",
+  "2026-12-21T12:00:00+09:00"
  ]
 }
