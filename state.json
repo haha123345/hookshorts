@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 151,
+ "episode": 152,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -153,7 +153,8 @@
   "https://www.goodnewsnetwork.org/244772-2/",
   "https://www.upworthy.com/pn-dutch-woman-how-are-you-america-culture-shock/",
   "https://www.boredpanda.com/mom-blames-amazon-ruining-christmas-video/",
-  "https://www.goodnewsnetwork.org/off-duty-plow-driver-leads-ambulance-carrying-newborn-50-miles-through-idaho-snowstorm-watch/"
+  "https://www.goodnewsnetwork.org/off-duty-plow-driver-leads-ambulance-carrying-newborn-50-miles-through-idaho-snowstorm-watch/",
+  "https://www.boredpanda.com/grieving-mother-breakup-pressure/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1635,6 +1636,16 @@
    "channels": [],
    "story": "https://www.goodnewsnetwork.org/off-duty-plow-driver-leads-ambulance-carrying-newborn-50-miles-through-idaho-snowstorm-watch/",
    "title": "쉬는 날 폭설 뚫고 갓난아기 구한 제설차 기사"
+  },
+  "ep152": {
+   "date": "2026-12-22 15:39",
+   "seconds": 80,
+   "theme": "사연",
+   "hook": "어머니 장례식 직후 / 명상 친구가 시킨 이별",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.boredpanda.com/grieving-mother-breakup-pressure/",
+   "title": "어머니 장례식 직후 명상 친구 조언으로 이별 통보한 남친"
   }
  },
  "archive": [
@@ -2951,6 +2962,15 @@
    "title": "쉬는 날 폭설 뚫고 갓난아기 구한 제설차 기사",
    "seconds": 68,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261223_0039_ep152.mp4",
+   "ep": "ep152",
+   "theme": "사연",
+   "title": "어머니 장례식 직후 명상 친구 조언으로 이별 통보한 남친",
+   "seconds": 80,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -4070,11 +4090,10 @@
   "avoid": []
  },
  "publish_slots": [
-  "2026-12-21T18:00:00+09:00",
-  "2026-12-21T21:00:00+09:00",
   "2026-12-22T12:00:00+09:00",
   "2026-12-22T18:00:00+09:00",
   "2026-12-22T21:00:00+09:00",
-  "2026-12-23T12:00:00+09:00"
+  "2026-12-23T12:00:00+09:00",
+  "2026-12-23T18:00:00+09:00"
  ]
 }
