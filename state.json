@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 152,
+ "episode": 153,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -154,7 +154,8 @@
   "https://www.upworthy.com/pn-dutch-woman-how-are-you-america-culture-shock/",
   "https://www.boredpanda.com/mom-blames-amazon-ruining-christmas-video/",
   "https://www.goodnewsnetwork.org/off-duty-plow-driver-leads-ambulance-carrying-newborn-50-miles-through-idaho-snowstorm-watch/",
-  "https://www.boredpanda.com/grieving-mother-breakup-pressure/"
+  "https://www.boredpanda.com/grieving-mother-breakup-pressure/",
+  "https://www.upworthy.com/man-shares-how-not-getting-wedding-invite-made-him-end-a-10-year-friendship-and-it-struck-a-chord-ex1/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1646,6 +1647,16 @@
    "channels": [],
    "story": "https://www.boredpanda.com/grieving-mother-breakup-pressure/",
    "title": "어머니 장례식 직후 명상 친구 조언으로 이별 통보한 남친"
+  },
+  "ep153": {
+   "date": "2026-12-22 18:07",
+   "seconds": 69,
+   "theme": "사연",
+   "hook": "10년 지기 친구가 / 결혼식에 안 부른 이유",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/man-shares-how-not-getting-wedding-invite-made-him-end-a-10-year-friendship-and-it-struck-a-chord-ex1/",
+   "title": "10년 지기 친구의 결혼식에 초대받지 못한 남자"
   }
  },
  "archive": [
@@ -2971,6 +2982,15 @@
    "title": "어머니 장례식 직후 명상 친구 조언으로 이별 통보한 남친",
    "seconds": 80,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261223_0307_ep153.mp4",
+   "ep": "ep153",
+   "theme": "사연",
+   "title": "10년 지기 친구의 결혼식에 초대받지 못한 남자",
+   "seconds": 69,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -4094,6 +4114,7 @@
   "2026-12-22T18:00:00+09:00",
   "2026-12-22T21:00:00+09:00",
   "2026-12-23T12:00:00+09:00",
-  "2026-12-23T18:00:00+09:00"
+  "2026-12-23T18:00:00+09:00",
+  "2026-12-23T21:00:00+09:00"
  ]
 }
