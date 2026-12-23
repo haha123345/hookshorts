@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 155,
+ "episode": 156,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -157,7 +157,8 @@
   "https://www.boredpanda.com/grieving-mother-breakup-pressure/",
   "https://www.upworthy.com/man-shares-how-not-getting-wedding-invite-made-him-end-a-10-year-friendship-and-it-struck-a-chord-ex1/",
   "https://www.upworthy.com/pn-lost-hiker-breaks-into-cabin-mount-elbert-owner-reaction/",
-  "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/"
+  "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
+  "https://www.upworthy.com/george-washington-had-a-secret-medicine-lab-it-was-actually-making-invisible-ink-for-his-spies/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1679,6 +1680,16 @@
    "channels": [],
    "story": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
    "title": "50만 장의 카드를 받은 시한부 소녀의 반전"
+  },
+  "ep156": {
+   "date": "2026-12-23 17:58",
+   "seconds": 73,
+   "theme": "사연",
+   "hook": "독립군이 비밀 약국에서 몰래 / 만들어낸 뜻밖의 물건",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/george-washington-had-a-secret-medicine-lab-it-was-actually-making-invisible-ink-for-his-spies/",
+   "title": "독립 영웅 워싱턴이 약국에서 몰래 만든 것"
   }
  },
  "archive": [
@@ -3031,6 +3042,15 @@
    "title": "50만 장의 카드를 받은 시한부 소녀의 반전",
    "seconds": 78,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261224_0259_ep156.mp4",
+   "ep": "ep156",
+   "theme": "사연",
+   "title": "독립 영웅 워싱턴이 약국에서 몰래 만든 것",
+   "seconds": 73,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -4154,6 +4174,7 @@
   "2026-12-23T18:00:00+09:00",
   "2026-12-23T21:00:00+09:00",
   "2026-12-24T12:00:00+09:00",
-  "2026-12-24T18:00:00+09:00"
+  "2026-12-24T18:00:00+09:00",
+  "2026-12-24T21:00:00+09:00"
  ]
 }
