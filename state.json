@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 154,
+ "episode": 155,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -156,7 +156,8 @@
   "https://www.goodnewsnetwork.org/off-duty-plow-driver-leads-ambulance-carrying-newborn-50-miles-through-idaho-snowstorm-watch/",
   "https://www.boredpanda.com/grieving-mother-breakup-pressure/",
   "https://www.upworthy.com/man-shares-how-not-getting-wedding-invite-made-him-end-a-10-year-friendship-and-it-struck-a-chord-ex1/",
-  "https://www.upworthy.com/pn-lost-hiker-breaks-into-cabin-mount-elbert-owner-reaction/"
+  "https://www.upworthy.com/pn-lost-hiker-breaks-into-cabin-mount-elbert-owner-reaction/",
+  "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1668,6 +1669,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/pn-lost-hiker-breaks-into-cabin-mount-elbert-owner-reaction/",
    "title": "산에서 길 잃고 남의 집 부순 등산객의 결말"
+  },
+  "ep155": {
+   "date": "2026-12-23 15:42",
+   "seconds": 78,
+   "theme": "사연",
+   "hook": "50만 장의 편지를 받은 / 시한부 소녀의 반전",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
+   "title": "50만 장의 카드를 받은 시한부 소녀의 반전"
   }
  },
  "archive": [
@@ -3011,6 +3022,15 @@
    "title": "산에서 길 잃고 남의 집 부순 등산객의 결말",
    "seconds": 79,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261224_0042_ep155.mp4",
+   "ep": "ep155",
+   "theme": "사연",
+   "title": "50만 장의 카드를 받은 시한부 소녀의 반전",
+   "seconds": 78,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -4130,11 +4150,10 @@
   "avoid": []
  },
  "publish_slots": [
-  "2026-12-22T18:00:00+09:00",
-  "2026-12-22T21:00:00+09:00",
   "2026-12-23T12:00:00+09:00",
   "2026-12-23T18:00:00+09:00",
   "2026-12-23T21:00:00+09:00",
-  "2026-12-24T12:00:00+09:00"
+  "2026-12-24T12:00:00+09:00",
+  "2026-12-24T18:00:00+09:00"
  ]
 }
