@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 153,
+ "episode": 154,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -155,7 +155,8 @@
   "https://www.boredpanda.com/mom-blames-amazon-ruining-christmas-video/",
   "https://www.goodnewsnetwork.org/off-duty-plow-driver-leads-ambulance-carrying-newborn-50-miles-through-idaho-snowstorm-watch/",
   "https://www.boredpanda.com/grieving-mother-breakup-pressure/",
-  "https://www.upworthy.com/man-shares-how-not-getting-wedding-invite-made-him-end-a-10-year-friendship-and-it-struck-a-chord-ex1/"
+  "https://www.upworthy.com/man-shares-how-not-getting-wedding-invite-made-him-end-a-10-year-friendship-and-it-struck-a-chord-ex1/",
+  "https://www.upworthy.com/pn-lost-hiker-breaks-into-cabin-mount-elbert-owner-reaction/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1657,6 +1658,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/man-shares-how-not-getting-wedding-invite-made-him-end-a-10-year-friendship-and-it-struck-a-chord-ex1/",
    "title": "10년 지기 친구의 결혼식에 초대받지 못한 남자"
+  },
+  "ep154": {
+   "date": "2026-12-23 08:48",
+   "seconds": 79,
+   "theme": "사연",
+   "hook": "영하 21도 산속 오두막을 부순 등산객 / 주인이 보인 반전 반응",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/pn-lost-hiker-breaks-into-cabin-mount-elbert-owner-reaction/",
+   "title": "산에서 길 잃고 남의 집 부순 등산객의 결말"
   }
  },
  "archive": [
@@ -2991,6 +3002,15 @@
    "title": "10년 지기 친구의 결혼식에 초대받지 못한 남자",
    "seconds": 69,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261223_1748_ep154.mp4",
+   "ep": "ep154",
+   "theme": "사연",
+   "title": "산에서 길 잃고 남의 집 부순 등산객의 결말",
+   "seconds": 79,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -4110,11 +4130,11 @@
   "avoid": []
  },
  "publish_slots": [
-  "2026-12-22T12:00:00+09:00",
   "2026-12-22T18:00:00+09:00",
   "2026-12-22T21:00:00+09:00",
   "2026-12-23T12:00:00+09:00",
   "2026-12-23T18:00:00+09:00",
-  "2026-12-23T21:00:00+09:00"
+  "2026-12-23T21:00:00+09:00",
+  "2026-12-24T12:00:00+09:00"
  ]
 }
