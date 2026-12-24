@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 156,
+ "episode": 157,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -158,7 +158,8 @@
   "https://www.upworthy.com/man-shares-how-not-getting-wedding-invite-made-him-end-a-10-year-friendship-and-it-struck-a-chord-ex1/",
   "https://www.upworthy.com/pn-lost-hiker-breaks-into-cabin-mount-elbert-owner-reaction/",
   "https://www.goodnewsnetwork.org/dorothy-ridgeway-500000-christmas-cards-1960/",
-  "https://www.upworthy.com/george-washington-had-a-secret-medicine-lab-it-was-actually-making-invisible-ink-for-his-spies/"
+  "https://www.upworthy.com/george-washington-had-a-secret-medicine-lab-it-was-actually-making-invisible-ink-for-his-spies/",
+  "https://www.boredpanda.com/husband-roasted-over-cheap-wife-birthday-gifts/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1690,6 +1691,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/george-washington-had-a-secret-medicine-lab-it-was-actually-making-invisible-ink-for-his-spies/",
    "title": "독립 영웅 워싱턴이 약국에서 몰래 만든 것"
+  },
+  "ep157": {
+   "date": "2026-12-24 08:47",
+   "seconds": 80,
+   "theme": "사연",
+   "hook": "생일에 마트 장 봐온 남편에게 / 바람피우란 악플 쏟아진 이유",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.boredpanda.com/husband-roasted-over-cheap-wife-birthday-gifts/",
+   "title": "생일 선물로 뒤집개와 치즈를 준 남편의 반전"
   }
  },
  "archive": [
@@ -3051,6 +3062,15 @@
    "title": "독립 영웅 워싱턴이 약국에서 몰래 만든 것",
    "seconds": 73,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261224_1747_ep157.mp4",
+   "ep": "ep157",
+   "theme": "사연",
+   "title": "생일 선물로 뒤집개와 치즈를 준 남편의 반전",
+   "seconds": 80,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -4170,11 +4190,11 @@
   "avoid": []
  },
  "publish_slots": [
-  "2026-12-23T12:00:00+09:00",
   "2026-12-23T18:00:00+09:00",
   "2026-12-23T21:00:00+09:00",
   "2026-12-24T12:00:00+09:00",
   "2026-12-24T18:00:00+09:00",
-  "2026-12-24T21:00:00+09:00"
+  "2026-12-24T21:00:00+09:00",
+  "2026-12-25T12:00:00+09:00"
  ]
 }
