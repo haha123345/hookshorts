@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 159,
+ "episode": 160,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -161,7 +161,8 @@
   "https://www.upworthy.com/george-washington-had-a-secret-medicine-lab-it-was-actually-making-invisible-ink-for-his-spies/",
   "https://www.boredpanda.com/husband-roasted-over-cheap-wife-birthday-gifts/",
   "https://www.upworthy.com/clint-eastwood-once-saved-a-mans-life-with-the-heimlich-hed-never-actually-done-it-before/",
-  "https://www.upworthy.com/dad-and-daughters-christmas-magic-potty-has-collected-12468-pounds-of-food-for-families/"
+  "https://www.upworthy.com/dad-and-daughters-christmas-magic-potty-has-collected-12468-pounds-of-food-for-families/",
+  "https://www.upworthy.com/somebody-dropped-a-cheetos-bag-in-carlsbad-caverns-and-it-was-world-changing-for-the-ecosystem-ex1/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1723,6 +1724,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/dad-and-daughters-christmas-magic-potty-has-collected-12468-pounds-of-food-for-families/",
    "title": "길가에 버려진 변기로 5톤 음식을 모은 아빠"
+  },
+  "ep160": {
+   "date": "2026-12-25 09:06",
+   "seconds": 67,
+   "theme": "사연",
+   "hook": "동굴에 떨어진 과자 하나가 / 생태계를 뒤흔든 이유",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/somebody-dropped-a-cheetos-bag-in-carlsbad-caverns-and-it-was-world-changing-for-the-ecosystem-ex1/",
+   "title": "동굴에 과자 봉지 하나 떨어뜨렸더니 벌어진 일"
   }
  },
  "archive": [
@@ -3111,6 +3122,15 @@
    "title": "길가에 버려진 변기로 5톤 음식을 모은 아빠",
    "seconds": 76,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261225_1806_ep160.mp4",
+   "ep": "ep160",
+   "theme": "사연",
+   "title": "동굴에 과자 봉지 하나 떨어뜨렸더니 벌어진 일",
+   "seconds": 67,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -4230,11 +4250,11 @@
   "avoid": []
  },
  "publish_slots": [
-  "2026-12-24T12:00:00+09:00",
   "2026-12-24T18:00:00+09:00",
   "2026-12-24T21:00:00+09:00",
   "2026-12-25T12:00:00+09:00",
   "2026-12-25T18:00:00+09:00",
-  "2026-12-25T21:00:00+09:00"
+  "2026-12-25T21:00:00+09:00",
+  "2026-12-26T12:00:00+09:00"
  ]
 }
