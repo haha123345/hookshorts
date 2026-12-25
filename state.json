@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 161,
+ "episode": 162,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -163,7 +163,8 @@
   "https://www.upworthy.com/clint-eastwood-once-saved-a-mans-life-with-the-heimlich-hed-never-actually-done-it-before/",
   "https://www.upworthy.com/dad-and-daughters-christmas-magic-potty-has-collected-12468-pounds-of-food-for-families/",
   "https://www.upworthy.com/somebody-dropped-a-cheetos-bag-in-carlsbad-caverns-and-it-was-world-changing-for-the-ecosystem-ex1/",
-  "https://www.upworthy.com/er-doctor-surprised-by-young-mom-of-teenage-son-ex1/"
+  "https://www.upworthy.com/er-doctor-surprised-by-young-mom-of-teenage-son-ex1/",
+  "https://www.goodnewsnetwork.org/human-jawbone-found-on-the-beach-believed-to-belong-to-viking/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1745,6 +1746,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/er-doctor-surprised-by-young-mom-of-teenage-son-ex1/",
    "title": "응급실 의사가 진짜 엄마가 아니라고 의심한 이유"
+  },
+  "ep162": {
+   "date": "2026-12-25 17:43",
+   "seconds": 75,
+   "theme": "사연",
+   "hook": "해변을 산책하다가 / 발밑에서 찾은 사람 턱뼈",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.goodnewsnetwork.org/human-jawbone-found-on-the-beach-believed-to-belong-to-viking/",
+   "title": "바닷가 모래밭에서 발견된 천 년 전 턱뼈의 정체"
   }
  },
  "archive": [
@@ -3151,6 +3162,15 @@
    "title": "응급실 의사가 진짜 엄마가 아니라고 의심한 이유",
    "seconds": 73,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261226_0244_ep162.mp4",
+   "ep": "ep162",
+   "theme": "사연",
+   "title": "바닷가 모래밭에서 발견된 천 년 전 턱뼈의 정체",
+   "seconds": 75,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -4274,6 +4294,7 @@
   "2026-12-25T18:00:00+09:00",
   "2026-12-25T21:00:00+09:00",
   "2026-12-26T12:00:00+09:00",
-  "2026-12-26T18:00:00+09:00"
+  "2026-12-26T18:00:00+09:00",
+  "2026-12-26T21:00:00+09:00"
  ]
 }
