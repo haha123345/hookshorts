@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 160,
+ "episode": 161,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -162,7 +162,8 @@
   "https://www.boredpanda.com/husband-roasted-over-cheap-wife-birthday-gifts/",
   "https://www.upworthy.com/clint-eastwood-once-saved-a-mans-life-with-the-heimlich-hed-never-actually-done-it-before/",
   "https://www.upworthy.com/dad-and-daughters-christmas-magic-potty-has-collected-12468-pounds-of-food-for-families/",
-  "https://www.upworthy.com/somebody-dropped-a-cheetos-bag-in-carlsbad-caverns-and-it-was-world-changing-for-the-ecosystem-ex1/"
+  "https://www.upworthy.com/somebody-dropped-a-cheetos-bag-in-carlsbad-caverns-and-it-was-world-changing-for-the-ecosystem-ex1/",
+  "https://www.upworthy.com/er-doctor-surprised-by-young-mom-of-teenage-son-ex1/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1734,6 +1735,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/somebody-dropped-a-cheetos-bag-in-carlsbad-caverns-and-it-was-world-changing-for-the-ecosystem-ex1/",
    "title": "동굴에 과자 봉지 하나 떨어뜨렸더니 벌어진 일"
+  },
+  "ep161": {
+   "date": "2026-12-25 15:47",
+   "seconds": 73,
+   "theme": "사연",
+   "hook": "응급실 의사가 끝까지 / 의심했던 엄마의 정체는?",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/er-doctor-surprised-by-young-mom-of-teenage-son-ex1/",
+   "title": "응급실 의사가 진짜 엄마가 아니라고 의심한 이유"
   }
  },
  "archive": [
@@ -3131,6 +3142,15 @@
    "title": "동굴에 과자 봉지 하나 떨어뜨렸더니 벌어진 일",
    "seconds": 67,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261226_0047_ep161.mp4",
+   "ep": "ep161",
+   "theme": "사연",
+   "title": "응급실 의사가 진짜 엄마가 아니라고 의심한 이유",
+   "seconds": 73,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -4250,11 +4270,10 @@
   "avoid": []
  },
  "publish_slots": [
-  "2026-12-24T18:00:00+09:00",
-  "2026-12-24T21:00:00+09:00",
   "2026-12-25T12:00:00+09:00",
   "2026-12-25T18:00:00+09:00",
   "2026-12-25T21:00:00+09:00",
-  "2026-12-26T12:00:00+09:00"
+  "2026-12-26T12:00:00+09:00",
+  "2026-12-26T18:00:00+09:00"
  ]
 }
