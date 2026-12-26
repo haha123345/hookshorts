@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 162,
+ "episode": 163,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -164,7 +164,8 @@
   "https://www.upworthy.com/dad-and-daughters-christmas-magic-potty-has-collected-12468-pounds-of-food-for-families/",
   "https://www.upworthy.com/somebody-dropped-a-cheetos-bag-in-carlsbad-caverns-and-it-was-world-changing-for-the-ecosystem-ex1/",
   "https://www.upworthy.com/er-doctor-surprised-by-young-mom-of-teenage-son-ex1/",
-  "https://www.goodnewsnetwork.org/human-jawbone-found-on-the-beach-believed-to-belong-to-viking/"
+  "https://www.goodnewsnetwork.org/human-jawbone-found-on-the-beach-believed-to-belong-to-viking/",
+  "https://www.upworthy.com/wildlife-researchers-discover-tigers-doing-something-that-we-previously-thought-went-against-their-very-nature-ex1/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1756,6 +1757,16 @@
    "channels": [],
    "story": "https://www.goodnewsnetwork.org/human-jawbone-found-on-the-beach-believed-to-belong-to-viking/",
    "title": "바닷가 모래밭에서 발견된 천 년 전 턱뼈의 정체"
+  },
+  "ep163": {
+   "date": "2026-12-26 08:47",
+   "seconds": 77,
+   "theme": "사연",
+   "hook": "남의 새끼들을 품어준 / 어미호랑이의 비밀",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/wildlife-researchers-discover-tigers-doing-something-that-we-previously-thought-went-against-their-very-nature-ex1/",
+   "title": "교과서 학설 뒤엎은 어미 호랑이들의 위대한 비밀"
   }
  },
  "archive": [
@@ -3171,6 +3182,15 @@
    "title": "바닷가 모래밭에서 발견된 천 년 전 턱뼈의 정체",
    "seconds": 75,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261226_1747_ep163.mp4",
+   "ep": "ep163",
+   "theme": "사연",
+   "title": "교과서 학설 뒤엎은 어미 호랑이들의 위대한 비밀",
+   "seconds": 77,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -4290,11 +4310,11 @@
   "avoid": []
  },
  "publish_slots": [
-  "2026-12-25T12:00:00+09:00",
   "2026-12-25T18:00:00+09:00",
   "2026-12-25T21:00:00+09:00",
   "2026-12-26T12:00:00+09:00",
   "2026-12-26T18:00:00+09:00",
-  "2026-12-26T21:00:00+09:00"
+  "2026-12-26T21:00:00+09:00",
+  "2026-12-27T12:00:00+09:00"
  ]
 }
