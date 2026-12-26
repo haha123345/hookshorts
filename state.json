@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 164,
+ "episode": 165,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -166,7 +166,8 @@
   "https://www.upworthy.com/er-doctor-surprised-by-young-mom-of-teenage-son-ex1/",
   "https://www.goodnewsnetwork.org/human-jawbone-found-on-the-beach-believed-to-belong-to-viking/",
   "https://www.upworthy.com/wildlife-researchers-discover-tigers-doing-something-that-we-previously-thought-went-against-their-very-nature-ex1/",
-  "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/"
+  "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
+  "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1778,6 +1779,16 @@
    "channels": [],
    "story": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
    "title": "낡은 구급차를 부수고 만든 세상에 하나뿐인 산타 썰매"
+  },
+  "ep165": {
+   "date": "2026-12-26 17:06",
+   "seconds": 72,
+   "theme": "사연",
+   "hook": "현관 카메라에 노래를 부르자 / 680만 원 팁이 쏟아졌습니다",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
+   "title": "현관 카메라 앞에서 노래한 배달 기사의 반전"
   }
  },
  "archive": [
@@ -3211,6 +3222,15 @@
    "title": "낡은 구급차를 부수고 만든 세상에 하나뿐인 산타 썰매",
    "seconds": 73,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261227_0206_ep165.mp4",
+   "ep": "ep165",
+   "theme": "사연",
+   "title": "현관 카메라 앞에서 노래한 배달 기사의 반전",
+   "seconds": 72,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -4334,6 +4354,7 @@
   "2026-12-26T18:00:00+09:00",
   "2026-12-26T21:00:00+09:00",
   "2026-12-27T12:00:00+09:00",
-  "2026-12-27T18:00:00+09:00"
+  "2026-12-27T18:00:00+09:00",
+  "2026-12-27T21:00:00+09:00"
  ]
 }
