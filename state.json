@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 165,
+ "episode": 166,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -167,7 +167,8 @@
   "https://www.goodnewsnetwork.org/human-jawbone-found-on-the-beach-believed-to-belong-to-viking/",
   "https://www.upworthy.com/wildlife-researchers-discover-tigers-doing-something-that-we-previously-thought-went-against-their-very-nature-ex1/",
   "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
-  "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/"
+  "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
+  "https://www.upworthy.com/four-guys-write-letter-to-neighbors-dog-and-the-dog-writes-back-ex1/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1789,6 +1790,16 @@
    "channels": [],
    "story": "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
    "title": "현관 카메라 앞에서 노래한 배달 기사의 반전"
+  },
+  "ep166": {
+   "date": "2026-12-27 08:50",
+   "seconds": 86,
+   "theme": "사연",
+   "hook": "영국 브리스톨의 청년 네 명이 / 이웃집 강아지에게 보낸 편지",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/four-guys-write-letter-to-neighbors-dog-and-the-dog-writes-back-ex1/",
+   "title": "이웃집 강아지에게 편지를 보냈더니 답장이 온 사연"
   }
  },
  "archive": [
@@ -3231,6 +3242,15 @@
    "title": "현관 카메라 앞에서 노래한 배달 기사의 반전",
    "seconds": 72,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261227_1750_ep166.mp4",
+   "ep": "ep166",
+   "theme": "사연",
+   "title": "이웃집 강아지에게 편지를 보냈더니 답장이 온 사연",
+   "seconds": 86,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -4350,11 +4370,11 @@
   "avoid": []
  },
  "publish_slots": [
-  "2026-12-26T12:00:00+09:00",
   "2026-12-26T18:00:00+09:00",
   "2026-12-26T21:00:00+09:00",
   "2026-12-27T12:00:00+09:00",
   "2026-12-27T18:00:00+09:00",
-  "2026-12-27T21:00:00+09:00"
+  "2026-12-27T21:00:00+09:00",
+  "2026-12-28T12:00:00+09:00"
  ]
 }
