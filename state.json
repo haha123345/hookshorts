@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 167,
+ "episode": 168,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -169,7 +169,8 @@
   "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
   "https://www.goodnewsnetwork.org/singing-amazon-driver-amos-jackson-5170-christmas-surprise/",
   "https://www.upworthy.com/four-guys-write-letter-to-neighbors-dog-and-the-dog-writes-back-ex1/",
-  "https://www.upworthy.com/ex-teacher-shares-the-four-things-she-couldnt-tell-parents-until-now-ex1/"
+  "https://www.upworthy.com/ex-teacher-shares-the-four-things-she-couldnt-tell-parents-until-now-ex1/",
+  "https://www.upworthy.com/dad-shares-his-toddler-restaurant-complaints-ex1/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1811,6 +1812,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/ex-teacher-shares-the-four-things-she-couldnt-tell-parents-until-now-ex1/",
    "title": "전직 교사가 퇴사 후 폭로한 아이들의 충격적인 학교 위생 실태"
+  },
+  "ep168": {
+   "date": "2026-12-27 17:31",
+   "seconds": 59,
+   "theme": "사연",
+   "hook": "미국에서 오픈한 식당에 갔는데 / 45분째 요리가 안 나와요",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/dad-shares-his-toddler-restaurant-complaints-ex1/",
+   "title": "손님을 방치하고 만화 본 18개월 사장님"
   }
  },
  "archive": [
@@ -3271,6 +3282,15 @@
    "title": "전직 교사가 퇴사 후 폭로한 아이들의 충격적인 학교 위생 실태",
    "seconds": 78,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261228_0231_ep168.mp4",
+   "ep": "ep168",
+   "theme": "사연",
+   "title": "손님을 방치하고 만화 본 18개월 사장님",
+   "seconds": 59,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -4403,6 +4423,7 @@
   "2026-12-27T18:00:00+09:00",
   "2026-12-27T21:00:00+09:00",
   "2026-12-28T12:00:00+09:00",
-  "2026-12-28T18:00:00+09:00"
+  "2026-12-28T18:00:00+09:00",
+  "2026-12-28T21:00:00+09:00"
  ]
 }
