@@ -3151,7 +3151,7 @@
    "theme": "사연",
    "title": "50만 장의 카드를 받은 시한부 소녀의 반전",
    "seconds": 78,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -3160,7 +3160,7 @@
    "theme": "사연",
    "title": "독립 영웅 워싱턴이 약국에서 몰래 만든 것",
    "seconds": 73,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -3169,7 +3169,7 @@
    "theme": "사연",
    "title": "생일 선물로 뒤집개와 치즈를 준 남편의 반전",
    "seconds": 80,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -3178,7 +3178,7 @@
    "theme": "사연",
    "title": "치즈 먹다 숨막힌 남성을 구한 83세 할아버지의 정체",
    "seconds": 74,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -3187,7 +3187,7 @@
    "theme": "사연",
    "title": "길가에 버려진 변기로 5톤 음식을 모은 아빠",
    "seconds": 76,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -3196,7 +3196,7 @@
    "theme": "사연",
    "title": "동굴에 과자 봉지 하나 떨어뜨렸더니 벌어진 일",
    "seconds": 67,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -3205,7 +3205,7 @@
    "theme": "사연",
    "title": "응급실 의사가 진짜 엄마가 아니라고 의심한 이유",
    "seconds": 73,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -3214,7 +3214,7 @@
    "theme": "사연",
    "title": "바닷가 모래밭에서 발견된 천 년 전 턱뼈의 정체",
    "seconds": 75,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -3223,7 +3223,7 @@
    "theme": "사연",
    "title": "교과서 학설 뒤엎은 어미 호랑이들의 위대한 비밀",
    "seconds": 77,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -3232,7 +3232,7 @@
    "theme": "사연",
    "title": "낡은 구급차를 부수고 만든 세상에 하나뿐인 산타 썰매",
    "seconds": 73,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -3241,7 +3241,7 @@
    "theme": "사연",
    "title": "현관 카메라 앞에서 노래한 배달 기사의 반전",
    "seconds": 72,
-   "used": false
+   "used": true
   },
   {
    "tag": "shorts-2026-12",
@@ -3250,7 +3250,7 @@
    "theme": "사연",
    "title": "이웃집 강아지에게 편지를 보냈더니 답장이 온 사연",
    "seconds": 86,
-   "used": false
+   "used": true
   }
  ],
  "channel_dump": {
@@ -4209,6 +4209,15 @@
    "tag": "shorts-2026-12",
    "asset": "long_20261220_2049.mp4",
    "thumb_asset": "long_20261220_2049_thumb.jpg"
+  },
+  {
+   "date": "2026-12-27 21:50",
+   "title": "[실화 몰아보기] 동굴에 떨어진 과자 봉지 하나가 불러온 대참사? 전 세계 놀라운 실화 12가지",
+   "youtube": null,
+   "minutes": 15.2,
+   "tag": "shorts-2026-12",
+   "asset": "long_20261227_2150.mp4",
+   "thumb_asset": "long_20261227_2150_thumb.jpg"
   }
  ],
  "tg_offset": 359912137,
