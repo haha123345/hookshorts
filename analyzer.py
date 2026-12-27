@@ -332,6 +332,10 @@ REPORT_PROMPT = """너는 한국 유튜브 쇼츠 성장 컨설턴트야. 아래
 1인칭 지어낸 사연('내 남편이~', '이혼한 시어머니가~')이나 막장 드라마형 가상 사연, 기사로 확인할 수 없는 설정은 넣지 마.
 경쟁 영상이 그런 가상 사연이면 competitor_patterns 에 '가상 사연형'이라고 표시하고, 따라 할 점은 형식(첫 문장·반전 위치·길이)만 뽑아.
 우리 채널 데이터가 '공개된 영상 없음'이거나 최근 영상이 없으면 one_line 에 '최근 업로드가 확인되지 않음 — 유튜브 업로드 상태 확인 필요'라고 써.
+그 이유에 '로그인'·'토큰'·'invalid_grant' 가 보이면 영상은 매일 만들어지는데 업로드만 막힌 상태야. 이때 my_channel 에 '채널 개설 후 첫 업로드'
+같은 말을 쓰지 말고, actions 1번은 반드시 '유튜브 다시 로그인 + 구글 클라우드 OAuth 동의 화면 게시 상태를 테스트→프로덕션으로 변경
+(테스트 상태면 7일마다 로그인이 끊김) + 클라우드 YT_TOKEN_JSON 시크릿 새 토큰으로 교체'로 써. 템플릿 제작·첫 영상 제작 같은 이미 하고 있는 일은 actions 에 넣지 마.
+참고: 2027년 2월 1일부터 새로 파트너 프로그램을 신청하는 채널은 '쇼츠 90일 2,000만 회 또는 롱폼 12개월 8,000시간'이 필요해 (기존 1,000만 회·4,000시간의 두 배).
 반드시 아래 JSON만 출력해:
 {{
  "one_line": "이번 주 핵심 한 줄",
@@ -356,7 +360,8 @@ def summarize(env, cfg, mine, comp, keywords):
 
     def mine_text():
         if not mine.get("public"):
-            return "공개된 영상 없음 (데이터 부족)"
+            why = mine.get("retention_note") or ""
+            return "공개된 영상 없음 (데이터 부족)" + (f" — 이유: {why}" if why else "")
         lines = ["주제별: " + "; ".join(
             f"{t['theme']} {t['count']}편 중앙값 {t['median_views']}회"
             + (f" 지속률 {t['avg_pct']}%" if t["avg_pct"] is not None else "") for t in mine["themes"])]

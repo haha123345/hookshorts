@@ -33,7 +33,7 @@ CLIP_DIR = INPUT_DIR / "clips"
 OUTPUT_DIR = BASE / "output"
 STATE_PATH = BASE / "state.json"
 CONFIG_PATH = BASE / "config.json"
-VERSION = "v25.6 (대본 끝 댓글 질문을 사연별로·반복 재생 자연스럽게, 주간 분석이 가상 막장 사연 후킹을 추천하지 않게)"
+VERSION = "v25.7 (유튜브 로그인 만료 안내에 'OAuth 프로덕션 전환·클라우드 토큰 교체' 추가, 주간 분석이 업로드 막힘을 1순위로·2027 파트너 기준 반영, 제목에 인물 관계 넣기)"
 
 
 # ================================================================ 설정/상태
@@ -1243,7 +1243,9 @@ def youtube_upload(tg, video, meta, ep, state=None, quiet=False):
         return vid
     except uploader.NotReady as e:
         print(f"  (유튜브 자동 업로드 건너뜀: {e})")
-        msg, hours, login = "유튜브 로그인이 필요해요. 텔레그램에 '로그인' 이라고 보내 주세요.", None, True
+        msg, hours, login = ("유튜브 로그인이 필요해요 (영상은 만들어졌지만 업로드는 못 했어요). 텔레그램에 '로그인' 이라고 보내 주세요.\n"
+                             "7일마다 끊긴다면 구글 클라우드 → OAuth 동의 화면 → 게시 상태를 '프로덕션'으로 바꾸고, "
+                             "클라우드로 돌리는 중이면 cloud_keys.bat 으로 YT_TOKEN_JSON 시크릿도 새 값으로 바꿔 주세요."), None, True
     except Exception as e:
         print(f"  (유튜브 업로드 실패: {e})")
         msg, hours, login = uploader.explain_error(e)

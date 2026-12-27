@@ -239,7 +239,9 @@ def explain_error(e):
         return ("유튜브 API 하루 사용량을 다 썼어요. 매일 오후 4~5시(한국 시간)에 초기화돼요.\n"
                 "초기화 뒤 자동으로 다시 올릴게요.", 6, False)
     if "invalid_grant" in low or "refresherror" in low or "token has been expired or revoked" in low:
-        return ("유튜브 로그인이 만료됐어요. 텔레그램에 '로그인' 이라고 보내서 다시 연결하면 자동으로 올릴게요.",
+        return ("유튜브 로그인이 만료됐어요. 텔레그램에 '로그인' 이라고 보내서 다시 연결하면 자동으로 올릴게요.\n"
+                "7일마다 끊긴다면: 구글 클라우드 → OAuth 동의 화면 → 게시 상태를 '테스트'에서 '프로덕션'으로 바꿔 주세요.\n"
+                "클라우드(GitHub)로 돌리는 중이면 다시 로그인한 뒤 cloud_keys.bat 으로 YT_TOKEN_JSON 시크릿도 새 값으로 바꿔야 해요.",
                 None, True)
     if "insufficientpermissions" in low or "insufficient authentication scopes" in low or "forbidden" in low:
         return ("업로드 권한이 없어요. '로그인'으로 다시 연결할 때 권한 체크박스를 모두 체크해 주세요.", None, True)
