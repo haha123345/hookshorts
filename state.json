@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 172,
+ "episode": 173,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -174,7 +174,8 @@
   "https://www.boredpanda.com/texas-man-facelift-transformation-david-harbour-comparison/",
   "https://www.boredpanda.com/mom-refuses-babysitting-loses-allowance/",
   "https://www.upworthy.com/pn-mauro-morandi-lived-alone-budelli-island-32-years-ex1/",
-  "https://www.upworthy.com/dog-tongue-versus-human-tongue-which-is-cleaner-experiment-ex1/"
+  "https://www.upworthy.com/dog-tongue-versus-human-tongue-which-is-cleaner-experiment-ex1/",
+  "https://www.goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1866,6 +1867,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/dog-tongue-versus-human-tongue-which-is-cleaner-experiment-ex1/",
    "title": "강아지 뽀뽀를 말리던 엄마에게 중학생 딸이 보여준 것"
+  },
+  "ep173": {
+   "date": "2026-12-29 16:18",
+   "seconds": 80,
+   "theme": "사연",
+   "hook": "맹수에 둘러싸인 여성을 구하려 / 이웃이 차를 몰고 돌진했습니다",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes/",
+   "title": "반려견 산책 중 맹수에게 포위된 여성과 이웃의 선택"
   }
  },
  "archive": [
@@ -3371,6 +3382,15 @@
    "title": "강아지 뽀뽀를 말리던 엄마에게 중학생 딸이 보여준 것",
    "seconds": 79,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261230_0118_ep173.mp4",
+   "ep": "ep173",
+   "theme": "사연",
+   "title": "반려견 산책 중 맹수에게 포위된 여성과 이웃의 선택",
+   "seconds": 80,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -4508,10 +4528,10 @@
   "avoid": []
  },
  "publish_slots": [
-  "2026-12-28T21:00:00+09:00",
   "2026-12-29T12:00:00+09:00",
   "2026-12-29T18:00:00+09:00",
   "2026-12-29T21:00:00+09:00",
-  "2026-12-30T12:00:00+09:00"
+  "2026-12-30T12:00:00+09:00",
+  "2026-12-30T18:00:00+09:00"
  ]
 }
