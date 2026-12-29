@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 171,
+ "episode": 172,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -173,7 +173,8 @@
   "https://www.upworthy.com/dad-shares-his-toddler-restaurant-complaints-ex1/",
   "https://www.boredpanda.com/texas-man-facelift-transformation-david-harbour-comparison/",
   "https://www.boredpanda.com/mom-refuses-babysitting-loses-allowance/",
-  "https://www.upworthy.com/pn-mauro-morandi-lived-alone-budelli-island-32-years-ex1/"
+  "https://www.upworthy.com/pn-mauro-morandi-lived-alone-budelli-island-32-years-ex1/",
+  "https://www.upworthy.com/dog-tongue-versus-human-tongue-which-is-cleaner-experiment-ex1/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1855,6 +1856,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/pn-mauro-morandi-lived-alone-budelli-island-32-years-ex1/",
    "title": "무인도에 불시착한 남자가 32년 만에 쫓겨난 이유"
+  },
+  "ep172": {
+   "date": "2026-12-29 09:33",
+   "seconds": 79,
+   "theme": "사연",
+   "hook": "강아지가 얼굴을 핥자 / 엄마가 비명을 지른 이유",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/dog-tongue-versus-human-tongue-which-is-cleaner-experiment-ex1/",
+   "title": "강아지 뽀뽀를 말리던 엄마에게 중학생 딸이 보여준 것"
   }
  },
  "archive": [
@@ -3351,6 +3362,15 @@
    "title": "무인도에 불시착한 남자가 32년 만에 쫓겨난 이유",
    "seconds": 82,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261229_1833_ep172.mp4",
+   "ep": "ep172",
+   "theme": "사연",
+   "title": "강아지 뽀뽀를 말리던 엄마에게 중학생 딸이 보여준 것",
+   "seconds": 79,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -4488,11 +4508,10 @@
   "avoid": []
  },
  "publish_slots": [
-  "2026-12-28T12:00:00+09:00",
-  "2026-12-28T18:00:00+09:00",
   "2026-12-28T21:00:00+09:00",
   "2026-12-29T12:00:00+09:00",
   "2026-12-29T18:00:00+09:00",
-  "2026-12-29T21:00:00+09:00"
+  "2026-12-29T21:00:00+09:00",
+  "2026-12-30T12:00:00+09:00"
  ]
 }
