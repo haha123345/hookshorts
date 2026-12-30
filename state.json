@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 175,
+ "episode": 176,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -177,7 +177,8 @@
   "https://www.upworthy.com/dog-tongue-versus-human-tongue-which-is-cleaner-experiment-ex1/",
   "https://www.goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes/",
   "https://www.upworthy.com/pn-becky-quick-warren-buffett-will/",
-  "https://www.boredpanda.com/pharmacy-worker-ferrero-rocher-legal-battle-update/"
+  "https://www.boredpanda.com/pharmacy-worker-ferrero-rocher-legal-battle-update/",
+  "https://www.upworthy.com/woman-comes-up-with-creative-hack-to-combat-dangerous-and-obnoxious-led-car-headlights/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1899,6 +1900,16 @@
    "channels": [],
    "story": "https://www.boredpanda.com/pharmacy-worker-ferrero-rocher-legal-battle-update/",
    "title": "초콜릿 상자 때문에 잘린 직원과 전 직장의 담판"
+  },
+  "ep176": {
+   "date": "2026-12-30 15:53",
+   "seconds": 79,
+   "theme": "사연",
+   "hook": "뒤차 눈뽕에 분노한 딸이 / 아빠와 함께 꾸민 복수 작전",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/woman-comes-up-with-creative-hack-to-combat-dangerous-and-obnoxious-led-car-headlights/",
+   "title": "뒤차 눈뽕에 분노한 딸과 아빠의 기발한 복수극"
   }
  },
  "archive": [
@@ -3431,6 +3442,15 @@
    "title": "초콜릿 상자 때문에 잘린 직원과 전 직장의 담판",
    "seconds": 80,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261231_0053_ep176.mp4",
+   "ep": "ep176",
+   "theme": "사연",
+   "title": "뒤차 눈뽕에 분노한 딸과 아빠의 기발한 복수극",
+   "seconds": 79,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -4568,10 +4588,10 @@
   "avoid": []
  },
  "publish_slots": [
-  "2026-12-29T21:00:00+09:00",
   "2026-12-30T12:00:00+09:00",
   "2026-12-30T18:00:00+09:00",
   "2026-12-30T21:00:00+09:00",
-  "2026-12-31T12:00:00+09:00"
+  "2026-12-31T12:00:00+09:00",
+  "2026-12-31T18:00:00+09:00"
  ]
 }
