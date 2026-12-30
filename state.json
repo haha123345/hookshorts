@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 174,
+ "episode": 175,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -176,7 +176,8 @@
   "https://www.upworthy.com/pn-mauro-morandi-lived-alone-budelli-island-32-years-ex1/",
   "https://www.upworthy.com/dog-tongue-versus-human-tongue-which-is-cleaner-experiment-ex1/",
   "https://www.goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes/",
-  "https://www.upworthy.com/pn-becky-quick-warren-buffett-will/"
+  "https://www.upworthy.com/pn-becky-quick-warren-buffett-will/",
+  "https://www.boredpanda.com/pharmacy-worker-ferrero-rocher-legal-battle-update/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1888,6 +1889,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/pn-becky-quick-warren-buffett-will/",
    "title": "억만장자의 유언장에 적힌 여성 앵커의 이름"
+  },
+  "ep175": {
+   "date": "2026-12-30 09:28",
+   "seconds": 80,
+   "theme": "사연",
+   "hook": "종이상자 하나로 잘린 직원에게 / 전 직장이 내민 뜻밖의 제안",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.boredpanda.com/pharmacy-worker-ferrero-rocher-legal-battle-update/",
+   "title": "초콜릿 상자 때문에 잘린 직원과 전 직장의 담판"
   }
  },
  "archive": [
@@ -3411,6 +3422,15 @@
    "title": "억만장자의 유언장에 적힌 여성 앵커의 이름",
    "seconds": 80,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261230_1828_ep175.mp4",
+   "ep": "ep175",
+   "theme": "사연",
+   "title": "초콜릿 상자 때문에 잘린 직원과 전 직장의 담판",
+   "seconds": 80,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -4548,11 +4568,10 @@
   "avoid": []
  },
  "publish_slots": [
-  "2026-12-29T12:00:00+09:00",
-  "2026-12-29T18:00:00+09:00",
   "2026-12-29T21:00:00+09:00",
   "2026-12-30T12:00:00+09:00",
   "2026-12-30T18:00:00+09:00",
-  "2026-12-30T21:00:00+09:00"
+  "2026-12-30T21:00:00+09:00",
+  "2026-12-31T12:00:00+09:00"
  ]
 }
