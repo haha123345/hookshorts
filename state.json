@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 176,
+ "episode": 177,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -178,7 +178,8 @@
   "https://www.goodnewsnetwork.org/woman-and-her-dog-rescued-by-neighbor-after-getting-swarmed-by-coyotes/",
   "https://www.upworthy.com/pn-becky-quick-warren-buffett-will/",
   "https://www.boredpanda.com/pharmacy-worker-ferrero-rocher-legal-battle-update/",
-  "https://www.upworthy.com/woman-comes-up-with-creative-hack-to-combat-dangerous-and-obnoxious-led-car-headlights/"
+  "https://www.upworthy.com/woman-comes-up-with-creative-hack-to-combat-dangerous-and-obnoxious-led-car-headlights/",
+  "https://www.upworthy.com/a-man-washed-his-jeans-in-a-tv-ad-marvin-gayes-voice-returned-to-the-british-charts/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1910,6 +1911,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/woman-comes-up-with-creative-hack-to-combat-dangerous-and-obnoxious-led-car-headlights/",
    "title": "뒤차 눈뽕에 분노한 딸과 아빠의 기발한 복수극"
+  },
+  "ep177": {
+   "date": "2026-12-30 18:30",
+   "seconds": 78,
+   "theme": "사연",
+   "hook": "세탁소에서 바지를 벗은 남자가 / 영국 차트를 점령해 버렸습니다",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/a-man-washed-his-jeans-in-a-tv-ad-marvin-gayes-voice-returned-to-the-british-charts/",
+   "title": "바지 벗고 세탁소 갔다가 영국 차트 1위 만든 남자"
   }
  },
  "archive": [
@@ -3451,6 +3462,15 @@
    "title": "뒤차 눈뽕에 분노한 딸과 아빠의 기발한 복수극",
    "seconds": 79,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261231_0330_ep177.mp4",
+   "ep": "ep177",
+   "theme": "사연",
+   "title": "바지 벗고 세탁소 갔다가 영국 차트 1위 만든 남자",
+   "seconds": 78,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -4592,6 +4612,7 @@
   "2026-12-30T18:00:00+09:00",
   "2026-12-30T21:00:00+09:00",
   "2026-12-31T12:00:00+09:00",
-  "2026-12-31T18:00:00+09:00"
+  "2026-12-31T18:00:00+09:00",
+  "2026-12-31T21:00:00+09:00"
  ]
 }
