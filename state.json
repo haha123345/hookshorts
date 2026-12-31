@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 179,
+ "episode": 180,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -181,7 +181,8 @@
   "https://www.upworthy.com/woman-comes-up-with-creative-hack-to-combat-dangerous-and-obnoxious-led-car-headlights/",
   "https://www.upworthy.com/a-man-washed-his-jeans-in-a-tv-ad-marvin-gayes-voice-returned-to-the-british-charts/",
   "https://www.upworthy.com/a-movie-cowboys-scream-kept-turning-up-in-space-a-sound-editor-gave-it-a-name-that-stuck/",
-  "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/"
+  "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
+  "https://www.upworthy.com/james-masons-1953-cartoon-short-of-poes-tell-tale-heart-was-banned-for-terrifying-audiences/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1943,6 +1944,16 @@
    "channels": [],
    "story": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
    "title": "실종된 반려견이 코요테 가족과 산 이유"
+  },
+  "ep180": {
+   "date": "2026-12-31 18:46",
+   "seconds": 78,
+   "theme": "사연",
+   "hook": "만화를 보던 관객들이 / 현장에서 기절한 이유",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/james-masons-1953-cartoon-short-of-poes-tell-tale-heart-was-banned-for-terrifying-audiences/",
+   "title": "만화영화를 보던 관객들이 극장에서 기절한 이유"
   }
  },
  "archive": [
@@ -3511,6 +3522,15 @@
    "title": "실종된 반려견이 코요테 가족과 산 이유",
    "seconds": 73,
    "used": false
+  },
+  {
+   "tag": "shorts-2027-01",
+   "asset": "20270101_0346_ep180.mp4",
+   "ep": "ep180",
+   "theme": "사연",
+   "title": "만화영화를 보던 관객들이 극장에서 기절한 이유",
+   "seconds": 78,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -4652,6 +4672,7 @@
   "2026-12-31T18:00:00+09:00",
   "2026-12-31T21:00:00+09:00",
   "2027-01-01T12:00:00+09:00",
-  "2027-01-01T18:00:00+09:00"
+  "2027-01-01T18:00:00+09:00",
+  "2027-01-01T21:00:00+09:00"
  ]
 }
