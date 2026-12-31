@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 178,
+ "episode": 179,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -180,7 +180,8 @@
   "https://www.boredpanda.com/pharmacy-worker-ferrero-rocher-legal-battle-update/",
   "https://www.upworthy.com/woman-comes-up-with-creative-hack-to-combat-dangerous-and-obnoxious-led-car-headlights/",
   "https://www.upworthy.com/a-man-washed-his-jeans-in-a-tv-ad-marvin-gayes-voice-returned-to-the-british-charts/",
-  "https://www.upworthy.com/a-movie-cowboys-scream-kept-turning-up-in-space-a-sound-editor-gave-it-a-name-that-stuck/"
+  "https://www.upworthy.com/a-movie-cowboys-scream-kept-turning-up-in-space-a-sound-editor-gave-it-a-name-that-stuck/",
+  "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1932,6 +1933,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/a-movie-cowboys-scream-kept-turning-up-in-space-a-sound-editor-gave-it-a-name-that-stuck/",
    "title": "할리우드 감독들이 75년간 몰래 숨겨둔 소리의 비밀"
+  },
+  "ep179": {
+   "date": "2026-12-31 16:08",
+   "seconds": 73,
+   "theme": "사연",
+   "hook": "산속에서 실종된 반려견이 / 야생 코요테 가족과 살고 있었습니다",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
+   "title": "실종된 반려견이 코요테 가족과 산 이유"
   }
  },
  "archive": [
@@ -3491,6 +3502,15 @@
    "title": "할리우드 감독들이 75년간 몰래 숨겨둔 소리의 비밀",
    "seconds": 77,
    "used": false
+  },
+  {
+   "tag": "shorts-2027-01",
+   "asset": "20270101_0108_ep179.mp4",
+   "ep": "ep179",
+   "theme": "사연",
+   "title": "실종된 반려견이 코요테 가족과 산 이유",
+   "seconds": 73,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -4628,10 +4648,10 @@
   "avoid": []
  },
  "publish_slots": [
-  "2026-12-30T21:00:00+09:00",
   "2026-12-31T12:00:00+09:00",
   "2026-12-31T18:00:00+09:00",
   "2026-12-31T21:00:00+09:00",
-  "2027-01-01T12:00:00+09:00"
+  "2027-01-01T12:00:00+09:00",
+  "2027-01-01T18:00:00+09:00"
  ]
 }
