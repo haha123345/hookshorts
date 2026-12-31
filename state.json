@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 177,
+ "episode": 178,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -179,7 +179,8 @@
   "https://www.upworthy.com/pn-becky-quick-warren-buffett-will/",
   "https://www.boredpanda.com/pharmacy-worker-ferrero-rocher-legal-battle-update/",
   "https://www.upworthy.com/woman-comes-up-with-creative-hack-to-combat-dangerous-and-obnoxious-led-car-headlights/",
-  "https://www.upworthy.com/a-man-washed-his-jeans-in-a-tv-ad-marvin-gayes-voice-returned-to-the-british-charts/"
+  "https://www.upworthy.com/a-man-washed-his-jeans-in-a-tv-ad-marvin-gayes-voice-returned-to-the-british-charts/",
+  "https://www.upworthy.com/a-movie-cowboys-scream-kept-turning-up-in-space-a-sound-editor-gave-it-a-name-that-stuck/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1921,6 +1922,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/a-man-washed-his-jeans-in-a-tv-ad-marvin-gayes-voice-returned-to-the-british-charts/",
    "title": "바지 벗고 세탁소 갔다가 영국 차트 1위 만든 남자"
+  },
+  "ep178": {
+   "date": "2026-12-31 09:19",
+   "seconds": 77,
+   "theme": "사연",
+   "hook": "악어에 물린 남자의 비명이 / 우주 대작에 울려 퍼진 이유",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/a-movie-cowboys-scream-kept-turning-up-in-space-a-sound-editor-gave-it-a-name-that-stuck/",
+   "title": "할리우드 감독들이 75년간 몰래 숨겨둔 소리의 비밀"
   }
  },
  "archive": [
@@ -3471,6 +3482,15 @@
    "title": "바지 벗고 세탁소 갔다가 영국 차트 1위 만든 남자",
    "seconds": 78,
    "used": false
+  },
+  {
+   "tag": "shorts-2026-12",
+   "asset": "20261231_1819_ep178.mp4",
+   "ep": "ep178",
+   "theme": "사연",
+   "title": "할리우드 감독들이 75년간 몰래 숨겨둔 소리의 비밀",
+   "seconds": 77,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -4608,11 +4628,10 @@
   "avoid": []
  },
  "publish_slots": [
-  "2026-12-30T12:00:00+09:00",
-  "2026-12-30T18:00:00+09:00",
   "2026-12-30T21:00:00+09:00",
   "2026-12-31T12:00:00+09:00",
   "2026-12-31T18:00:00+09:00",
-  "2026-12-31T21:00:00+09:00"
+  "2026-12-31T21:00:00+09:00",
+  "2027-01-01T12:00:00+09:00"
  ]
 }
