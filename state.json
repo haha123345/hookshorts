@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 181,
+ "episode": 182,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -183,7 +183,8 @@
   "https://www.upworthy.com/a-movie-cowboys-scream-kept-turning-up-in-space-a-sound-editor-gave-it-a-name-that-stuck/",
   "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
   "https://www.upworthy.com/james-masons-1953-cartoon-short-of-poes-tell-tale-heart-was-banned-for-terrifying-audiences/",
-  "https://www.upworthy.com/pn-woman-gta-6-app-boyfriend-real-life-missions/"
+  "https://www.upworthy.com/pn-woman-gta-6-app-boyfriend-real-life-missions/",
+  "https://www.boredpanda.com/aunt-demands-not-waste-money-grandmas-clock/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1965,6 +1966,16 @@
    "channels": [],
    "story": "https://www.upworthy.com/pn-woman-gta-6-app-boyfriend-real-life-missions/",
    "title": "게임에 빠진 남친을 위해 심부름 앱을 만든 여자의 결말"
+  },
+  "ep182": {
+   "date": "2027-01-01 16:27",
+   "seconds": 76,
+   "theme": "사연",
+   "hook": "버려진 시계를 고쳤더니 / 갑자기 이모가 찾아왔습니다",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.boredpanda.com/aunt-demands-not-waste-money-grandmas-clock/",
+   "title": "할머니 유품 100만 원 들여 고쳤더니 찾아온 이모"
   }
  },
  "archive": [
@@ -3551,6 +3562,15 @@
    "title": "게임에 빠진 남친을 위해 심부름 앱을 만든 여자의 결말",
    "seconds": 76,
    "used": false
+  },
+  {
+   "tag": "shorts-2027-01",
+   "asset": "20270102_0127_ep182.mp4",
+   "ep": "ep182",
+   "theme": "사연",
+   "title": "할머니 유품 100만 원 들여 고쳤더니 찾아온 이모",
+   "seconds": 76,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -4688,10 +4708,10 @@
   "avoid": []
  },
  "publish_slots": [
-  "2026-12-31T21:00:00+09:00",
   "2027-01-01T12:00:00+09:00",
   "2027-01-01T18:00:00+09:00",
   "2027-01-01T21:00:00+09:00",
-  "2027-01-02T12:00:00+09:00"
+  "2027-01-02T12:00:00+09:00",
+  "2027-01-02T18:00:00+09:00"
  ]
 }
