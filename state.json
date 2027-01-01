@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 182,
+ "episode": 183,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -184,7 +184,8 @@
   "https://www.goodnewsnetwork.org/lost-in-the-woods-a-hansel-and-gretel-trail-of-hotdogs-brought-a-womans-beloved-dog-home/",
   "https://www.upworthy.com/james-masons-1953-cartoon-short-of-poes-tell-tale-heart-was-banned-for-terrifying-audiences/",
   "https://www.upworthy.com/pn-woman-gta-6-app-boyfriend-real-life-missions/",
-  "https://www.boredpanda.com/aunt-demands-not-waste-money-grandmas-clock/"
+  "https://www.boredpanda.com/aunt-demands-not-waste-money-grandmas-clock/",
+  "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1976,6 +1977,16 @@
    "channels": [],
    "story": "https://www.boredpanda.com/aunt-demands-not-waste-money-grandmas-clock/",
    "title": "할머니 유품 100만 원 들여 고쳤더니 찾아온 이모"
+  },
+  "ep183": {
+   "date": "2027-01-01 19:02",
+   "seconds": 78,
+   "theme": "사연",
+   "hook": "해변에서 주운 꼬마 배에 적힌 / 주소로 보낸 사진의 비밀",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
+   "title": "중학생들이 띄운 장난감 배를 영국 가족이 발견한 사연"
   }
  },
  "archive": [
@@ -3571,6 +3582,15 @@
    "title": "할머니 유품 100만 원 들여 고쳤더니 찾아온 이모",
    "seconds": 76,
    "used": false
+  },
+  {
+   "tag": "shorts-2027-01",
+   "asset": "20270102_0402_ep183.mp4",
+   "ep": "ep183",
+   "theme": "사연",
+   "title": "중학생들이 띄운 장난감 배를 영국 가족이 발견한 사연",
+   "seconds": 78,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -4712,6 +4732,7 @@
   "2027-01-01T18:00:00+09:00",
   "2027-01-01T21:00:00+09:00",
   "2027-01-02T12:00:00+09:00",
-  "2027-01-02T18:00:00+09:00"
+  "2027-01-02T18:00:00+09:00",
+  "2027-01-02T21:00:00+09:00"
  ]
 }
