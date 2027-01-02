@@ -1,7 +1,7 @@
 {
  "chat_id": 6459662764,
  "story_requests": [],
- "episode": 183,
+ "episode": 184,
  "stories_used": [
   "https://www.odditycentral.com/news/man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife.html?utm_source=rss&utm_medium=rss&utm_campaign=man-gets-jail-time-for-using-robot-vacuum-to-record-cheating-wife",
   "https://www.goodnewsnetwork.org/3-italian-hobbits-searched-for-irishmans-precious-wedding-ring-for-days-before-bringing-it-to-his-home/",
@@ -185,7 +185,8 @@
   "https://www.upworthy.com/james-masons-1953-cartoon-short-of-poes-tell-tale-heart-was-banned-for-terrifying-audiences/",
   "https://www.upworthy.com/pn-woman-gta-6-app-boyfriend-real-life-missions/",
   "https://www.boredpanda.com/aunt-demands-not-waste-money-grandmas-clock/",
-  "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/"
+  "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
+  "https://www.upworthy.com/guy-who-found-lost-album-in-thrift-shop-reunited-band-to-share-music-with-the-world-ex1/"
  ],
  "pending_uploads": [],
  "episodes": {
@@ -1987,6 +1988,16 @@
    "channels": [],
    "story": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
    "title": "중학생들이 띄운 장난감 배를 영국 가족이 발견한 사연"
+  },
+  "ep184": {
+   "date": "2027-01-02 09:10",
+   "seconds": 80,
+   "theme": "사연",
+   "hook": "4달러 판을 들려주자 / 58년 만에 울컥한 할아버지",
+   "youtube": null,
+   "channels": [],
+   "story": "https://www.upworthy.com/guy-who-found-lost-album-in-thrift-shop-reunited-band-to-share-music-with-the-world-ex1/",
+   "title": "4달러 레코드판으로 되찾은 58년 전 음악과 할아버지"
   }
  },
  "archive": [
@@ -3591,6 +3602,15 @@
    "title": "중학생들이 띄운 장난감 배를 영국 가족이 발견한 사연",
    "seconds": 78,
    "used": false
+  },
+  {
+   "tag": "shorts-2027-01",
+   "asset": "20270102_1810_ep184.mp4",
+   "ep": "ep184",
+   "theme": "사연",
+   "title": "4달러 레코드판으로 되찾은 58년 전 음악과 할아버지",
+   "seconds": 80,
+   "used": false
   }
  ],
  "channel_dump": {
@@ -4728,11 +4748,11 @@
   "avoid": []
  },
  "publish_slots": [
-  "2027-01-01T12:00:00+09:00",
   "2027-01-01T18:00:00+09:00",
   "2027-01-01T21:00:00+09:00",
   "2027-01-02T12:00:00+09:00",
   "2027-01-02T18:00:00+09:00",
-  "2027-01-02T21:00:00+09:00"
+  "2027-01-02T21:00:00+09:00",
+  "2027-01-03T12:00:00+09:00"
  ]
 }
